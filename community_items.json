@@ -12,7 +12,11 @@
     "hat": "https://raw.githubusercontent.com/uri861/bluesquare3sharedlevels/main/community/8rp9bpnheae51yytu6lgneon/hat.png"
    },
    "w": 240,
-   "h": 163
+   "h": 163,
+   "nudge": [
+    -10,
+    10
+   ]
   }
  ]
 }

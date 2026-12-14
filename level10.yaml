@@ -1,4 +1,4 @@
-background: (0, 191, 255)
+background: (255, 154, 157)
 player:
   size:
     - 80
@@ -9,7 +9,7 @@ player:
   die sound: sound\die sound.mp3
   location:
     - 700
-    - 684
+    - 364
   images:
     regular: graphics\character.png
     right: graphics\right character.png
@@ -18,8 +18,8 @@ player:
     die: graphics\die character.png
 monster:
   location:
-    - 1300
-    - 364
+    - 400
+    - 684
   size:
     - 80
     - 80
@@ -44,12 +44,12 @@ monster:
 gun:
   image: graphics\gun.png
   location:
-    - 1003
-    - -11
+    - 103
+    - 477
   size:
     - 95
     - 75
-  price: 1
+  price: 0
   strength: 10
   bullet speed: 15
   bullet image: graphics\bullet.png
@@ -64,9 +64,7 @@ coins:
     - 50
     - 50
   sound: sound\cha-ching.mp3
-  locations:
-    - - 1225
-      - -11
+  locations: []
 coins that slows the monster:
   image: graphics\red coin.png
   size:
@@ -78,171 +76,175 @@ coins that slows the monster:
 boxes:
   - type: single box
     location:
-      - 0
+      - 200
       - 664
-  - type: single box
-    location:
-      - 0
-      - 564
-  - type: single box
-    location:
-      - 0
-      - 464
-  - type: single box
-    location:
-      - 0
-      - 164
-  - type: single box
-    location:
-      - 0
-      - 264
-  - type: single box
-    location:
-      - 0
-      - 364
-  - type: single box
-    location:
-      - 1200
-      - 664
-  - type: single box
-    location:
-      - 1200
-      - 564
-  - type: single box
-    location:
-      - 1200
-      - 464
-  - type: single box
-    location:
-      - 1200
-      - 364
-  - type: single box
-    location:
-      - 1200
-      - 264
-  - type: single box
-    location:
-      - 1200
-      - 164
-  - type: single box
-    location:
-      - 1200
-      - 64
-  - type: single box
-    location:
-      - 1100
-      - 64
-  - type: single box
-    location:
-      - 1000
-      - 64
-  - type: single box
-    location:
-      - 900
-      - 64
-  - type: single box
-    location:
-      - 800
-      - 64
-  - type: single box
-    location:
-      - 700
-      - 64
-  - type: single box
-    location:
-      - 600
-      - 64
-  - type: single box
-    location:
-      - 500
-      - 64
-  - type: single box
-    location:
-      - 400
-      - 64
-  - type: single box
-    location:
-      - 300
-      - 64
   - type: single box
     location:
       - 200
-      - 64
+      - 564
   - type: single box
     location:
-      - 0
-      - 64
+      - 200
+      - 464
   - type: single box
     location:
-      - 100
-      - 64
-  - type: laser up
+      - 1200
+      - 464
+  - type: single box
     location:
-      - 600
-      - 164
-  - type: laser up
+      - 1200
+      - 564
+  - type: single box
     location:
-      - 700
-      - 164
-  - type: laser up
-    location:
-      - 800
-      - 164
-  - type: laser up
-    location:
-      - 500
-      - 164
-  - type: laser up
-    location:
-      - 900
-      - 164
-  - type: laser up
-    location:
-      - 1000
-      - 164
-  - type: laser up
+      - 1200
+      - 664
+  - type: single box
     location:
       - 1100
-      - 164
-  - type: laser up
-    location:
-      - 100
-      - 164
+      - 464
   - type: single box
     location:
-      - 900
-      - 564
+      - 1000
+      - 464
   - type: single box
-    location:
-      - 800
-      - 564
-  - type: single box
-    location:
-      - 700
-      - 564
-  - type: single box
-    location:
-      - 600
-      - 564
-obstacles:
-  - type: laser
-    location:
-      - 100
-      - 564
-  - type: laser
-    location:
-      - 400
-      - 564
-  - type: laser
-    location:
-      - 700
-      - 564
-  - type: fast
     location:
       - 800
       - 464
+  - type: single box
+    location:
+      - 900
+      - 464
+  - type: single box
+    location:
+      - 700
+      - 464
+  - type: single box
+    location:
+      - 500
+      - 464
+  - type: single box
+    location:
+      - 600
+      - 464
+  - type: single box
+    location:
+      - 400
+      - 464
+  - type: single box
+    location:
+      - 300
+      - 464
+obstacles: []
 on off obstacles: []
-bullet rotators: []
+bullet rotators:
+  - type: right
+    location:
+      - 300
+      - 364
+  - type: right
+    location:
+      - 400
+      - 364
+  - type: right
+    location:
+      - 500
+      - 364
+  - type: right
+    location:
+      - 600
+      - 364
+  - type: right
+    location:
+      - 800
+      - 364
+  - type: right
+    location:
+      - 700
+      - 364
+  - type: right
+    location:
+      - 900
+      - 364
+  - type: right
+    location:
+      - 1000
+      - 364
+  - type: right
+    location:
+      - 1100
+      - 364
+  - type: right
+    location:
+      - 1100
+      - 264
+  - type: right
+    location:
+      - 1000
+      - 264
+  - type: right
+    location:
+      - 900
+      - 264
+  - type: right
+    location:
+      - 800
+      - 264
+  - type: right
+    location:
+      - 700
+      - 264
+  - type: right
+    location:
+      - 300
+      - 264
+  - type: right
+    location:
+      - 500
+      - 264
+  - type: right
+    location:
+      - 400
+      - 264
+  - type: right
+    location:
+      - 600
+      - 264
+  - type: right
+    location:
+      - 300
+      - 164
+  - type: right
+    location:
+      - 400
+      - 164
+  - type: right
+    location:
+      - 500
+      - 164
+  - type: right
+    location:
+      - 600
+      - 164
+  - type: right
+    location:
+      - 800
+      - 164
+  - type: right
+    location:
+      - 700
+      - 164
+  - type: right
+    location:
+      - 900
+      - 164
+  - type: right
+    location:
+      - 1000
+      - 164
+  - type: right
+    location:
+      - 1100
+      - 164
 flip gravity: []
 speed: []
 slow: []

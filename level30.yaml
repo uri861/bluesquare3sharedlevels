@@ -1,0 +1,3264 @@
+background: (3, 157, 255)
+player:
+  size:
+    - 80
+    - 80
+  speed: 10
+  jump speed: 30
+  gravity: 1.5
+  die sound: sound\die sound.mp3
+  location:
+    - 800
+    - 684
+  images:
+    regular: graphics\character.png
+    right: graphics\right character.png
+    left: graphics\left character.png
+    jump: graphics\jump character.png
+    die: graphics\die character.png
+monster:
+  location:
+    - 5500
+    - -6716
+  size:
+    - 80
+    - 80
+  gravity: 0.1
+  speed: 5
+  jump speed: 30
+  die sound: sound\die sound.mp3
+  images:
+    regular: graphics\monster.png
+    right: graphics\monster right.png
+    left: graphics\monster left.png
+    jump: graphics\monster jump.png
+    die: graphics\die monster.png
+  horns:
+    image: graphics\monster horns.png
+    size:
+      - 107
+      - 50
+    relative location:
+      - -13
+      - -35
+gun:
+  image: graphics\gun.png
+  location:
+    - 5003
+    - -6411
+  size:
+    - 95
+    - 75
+  price: 25
+  strength: 10
+  bullet speed: 15
+  bullet image: graphics\bullet.png
+checkpoints:
+  green flag image: graphics\green flag.png
+  red flag image: graphics\red flag.png
+  sound: sound\ping.mp3
+  locations:
+    - - 3950
+      - -1636
+    - - 5700
+      - -6286
+coins:
+  image: graphics\coin.png
+  size:
+    - 50
+    - 50
+  sound: sound\cha-ching.mp3
+  locations:
+    - - 3825
+      - -1411
+    - - 4303
+      - -1736
+    - - 4337
+      - -1759
+    - - 4372
+      - -1747
+    - - 4400
+      - -1717
+    - - 4418
+      - -1740
+    - - 4447
+      - -1768
+    - - 4484
+      - -1767
+    - - 4509
+      - -1737
+    - - 4771
+      - -1972
+    - - 4798
+      - -1994
+    - - 4833
+      - -1998
+    - - 4858
+      - -1969
+    - - 4868
+      - -1940
+    - - 4891
+      - -1973
+    - - 4919
+      - -2001
+    - - 4954
+      - -1988
+    - - 4400
+      - -1698
+    - - 1831
+      - -1266
+    - - 1863
+      - -1286
+    - - 1902
+      - -1274
+    - - 1917
+      - -1252
+    - - 1946
+      - -1281
+    - - 1978
+      - -1295
+    - - 2006
+      - -1283
+coins that slows the monster:
+  image: graphics\red coin.png
+  size:
+    - 81
+    - 81
+  sound: sound\cha-ching.mp3
+  speed down: 4
+  locations: []
+boxes:
+  - type: single box
+    location:
+      - 300
+      - 664
+  - type: single box
+    location:
+      - 300
+      - 564
+  - type: single box
+    location:
+      - 300
+      - 464
+  - type: single box
+    location:
+      - 300
+      - 364
+  - type: single box
+    location:
+      - 300
+      - 264
+  - type: single box
+    location:
+      - -100
+      - 664
+  - type: single box
+    location:
+      - -100
+      - 564
+  - type: single box
+    location:
+      - -100
+      - 464
+  - type: single box
+    location:
+      - -100
+      - 364
+  - type: single box
+    location:
+      - -100
+      - 264
+  - type: single box
+    location:
+      - -100
+      - 164
+  - type: single box
+    location:
+      - -100
+      - 64
+  - type: single box
+    location:
+      - -100
+      - -36
+  - type: single box
+    location:
+      - 300
+      - -136
+  - type: single box
+    location:
+      - 300
+      - -36
+  - type: single box
+    location:
+      - 300
+      - 64
+  - type: single box
+    location:
+      - 300
+      - 164
+  - type: single box
+    location:
+      - -100
+      - -136
+  - type: single box
+    location:
+      - -100
+      - -236
+  - type: single box
+    location:
+      - 300
+      - -236
+  - type: single box
+    location:
+      - -100
+      - -336
+  - type: single box
+    location:
+      - 0
+      - -336
+  - type: single box
+    location:
+      - 100
+      - -336
+  - type: single box
+    location:
+      - 200
+      - -336
+  - type: single box
+    location:
+      - 300
+      - -336
+  - type: single box
+    location:
+      - 100
+      - 364
+  - type: single box
+    location:
+      - 0
+      - 464
+  - type: single box
+    location:
+      - 100
+      - 464
+  - type: single box
+    location:
+      - 200
+      - 464
+  - type: single box
+    location:
+      - 0
+      - 264
+  - type: single box
+    location:
+      - 100
+      - 264
+  - type: single box
+    location:
+      - 200
+      - 264
+  - type: single box
+    location:
+      - 100
+      - 164
+  - type: single box
+    location:
+      - 0
+      - 64
+  - type: single box
+    location:
+      - 100
+      - 64
+  - type: single box
+    location:
+      - 200
+      - 64
+  - type: single box
+    location:
+      - 100
+      - -36
+  - type: single box
+    location:
+      - 100
+      - -136
+  - type: single box
+    location:
+      - 0
+      - -136
+  - type: single box
+    location:
+      - 100
+      - -236
+  - type: single box
+    location:
+      - 200
+      - -136
+  - type: single box
+    location:
+      - 0
+      - 564
+  - type: single box
+    location:
+      - 200
+      - 664
+  - type: single box
+    location:
+      - 200
+      - 564
+  - type: single box
+    location:
+      - 0
+      - 664
+  - type: left signboard
+    location:
+      - 135
+      - 592
+  - type: short black line col
+    location:
+      - 407
+      - -333
+  - type: short black line col
+    location:
+      - 410
+      - -246
+  - type: short black line col
+    location:
+      - 412
+      - -161
+  - type: short black line col
+    location:
+      - 420
+      - -70
+  - type: short black line col
+    location:
+      - 428
+      - 6
+  - type: short black line col
+    location:
+      - 434
+      - 86
+  - type: short black line col
+    location:
+      - 440
+      - 161
+  - type: short black line col
+    location:
+      - 447
+      - 241
+  - type: short black line col
+    location:
+      - 452
+      - 325
+  - type: short black line col
+    location:
+      - 458
+      - 402
+  - type: short black line col
+    location:
+      - 464
+      - 482
+  - type: short black line col
+    location:
+      - 468
+      - 560
+  - type: short black line col
+    location:
+      - 474
+      - 646
+  - type: short black line col
+    location:
+      - 478
+      - 686
+  - type: short black line col
+    location:
+      - 613
+      - 681
+  - type: short black line col
+    location:
+      - 606
+      - 612
+  - type: short black line col
+    location:
+      - 599
+      - 550
+  - type: short black line col
+    location:
+      - 593
+      - 474
+  - type: short black line col
+    location:
+      - 588
+      - 393
+  - type: short black line col
+    location:
+      - 583
+      - 328
+  - type: short black line col
+    location:
+      - 577
+      - 243
+  - type: short black line col
+    location:
+      - 570
+      - 164
+  - type: short black line col
+    location:
+      - 565
+      - 82
+  - type: short black line col
+    location:
+      - 561
+      - -4
+  - type: short black line col
+    location:
+      - 554
+      - -89
+  - type: short black line col
+    location:
+      - 550
+      - -171
+  - type: short black line col
+    location:
+      - 544
+      - -243
+  - type: short black line col
+    location:
+      - 540
+      - -321
+  - type: short black line
+    location:
+      - 412
+      - -221
+  - type: short black line
+    location:
+      - 455
+      - -221
+  - type: short black line
+    location:
+      - 419
+      - -102
+  - type: short black line
+    location:
+      - 459
+      - -104
+  - type: short black line
+    location:
+      - 428
+      - 15
+  - type: short black line
+    location:
+      - 471
+      - 15
+  - type: short black line
+    location:
+      - 435
+      - 113
+  - type: short black line
+    location:
+      - 471
+      - 113
+  - type: short black line
+    location:
+      - 447
+      - 221
+  - type: short black line
+    location:
+      - 473
+      - 221
+  - type: short black line
+    location:
+      - 452
+      - 327
+  - type: short black line
+    location:
+      - 484
+      - 329
+  - type: short black line
+    location:
+      - 462
+      - 419
+  - type: short black line
+    location:
+      - 496
+      - 421
+  - type: short black line
+    location:
+      - 465
+      - 515
+  - type: short black line
+    location:
+      - 503
+      - 513
+  - type: short black line
+    location:
+      - 477
+      - 605
+  - type: short black line
+    location:
+      - 508
+      - 603
+  - type: short black line
+    location:
+      - 483
+      - 688
+  - type: short black line
+    location:
+      - 515
+      - 688
+  - type: short black line
+    location:
+      - 385
+      - -713
+  - type: short black line
+    location:
+      - 492
+      - -900
+  - type: short black line
+    location:
+      - 712
+      - -911
+  - type: short black line
+    location:
+      - 882
+      - -906
+  - type: short black line
+    location:
+      - 1330
+      - -1022
+  - type: short black line
+    location:
+      - 1490
+      - -1049
+  - type: short black line
+    location:
+      - 1724
+      - -1036
+  - type: short black line
+    location:
+      - 2187
+      - -1148
+  - type: short black line
+    location:
+      - 2380
+      - -1194
+  - type: short black line
+    location:
+      - 2611
+      - -1201
+  - type: short black line
+    location:
+      - 0
+      - -536
+  - type: single box
+    location:
+      - 3200
+      - -1536
+  - type: single box
+    location:
+      - 3300
+      - -1536
+  - type: single box
+    location:
+      - 3100
+      - -1136
+  - type: single box
+    location:
+      - 3200
+      - -1036
+  - type: single box
+    location:
+      - 3300
+      - -1036
+  - type: single box
+    location:
+      - 3400
+      - -1036
+  - type: single box
+    location:
+      - 3500
+      - -1036
+  - type: single box
+    location:
+      - 3400
+      - -1536
+  - type: single box
+    location:
+      - 3500
+      - -1536
+  - type: single box
+    location:
+      - 3600
+      - -1436
+  - type: single box
+    location:
+      - 3600
+      - -1136
+  - type: single box
+    location:
+      - 3700
+      - -1236
+  - type: single box
+    location:
+      - 3700
+      - -1336
+  - type: single box
+    location:
+      - 3800
+      - -1336
+  - type: single box
+    location:
+      - 3900
+      - -1336
+  - type: single box
+    location:
+      - 3900
+      - -1436
+  - type: single box
+    location:
+      - 3800
+      - -1536
+  - type: single box
+    location:
+      - 3900
+      - -1536
+  - type: single box
+    location:
+      - 4000
+      - -1536
+  - type: black line col
+    location:
+      - 3400
+      - -1736
+  - type: black line
+    location:
+      - 3250
+      - -1736
+  - type: short black line
+    location:
+      - 3270
+      - -1125
+  - type: short black line col
+    location:
+      - 3362
+      - -1215
+  - type: short black line col
+    location:
+      - 3362
+      - -1303
+  - type: short black line col
+    location:
+      - 3354
+      - -1126
+  - type: short black line col
+    location:
+      - 3275
+      - -1124
+  - type: short black line
+    location:
+      - 5261
+      - -1972
+  - type: short black line
+    location:
+      - 5495
+      - -1961
+  - type: short black line
+    location:
+      - 7550
+      - -4186
+  - type: short black line
+    location:
+      - 7600
+      - -4186
+  - type: short black line
+    location:
+      - 7150
+      - -4186
+  - type: short black line
+    location:
+      - 7100
+      - -4186
+  - type: short black line
+    location:
+      - 6100
+      - -2386
+  - type: short black line
+    location:
+      - 6400
+      - -2586
+  - type: short black line
+    location:
+      - 6200
+      - -2986
+  - type: short black line
+    location:
+      - 6650
+      - -3136
+  - type: short black line
+    location:
+      - 7150
+      - -3286
+  - type: short black line
+    location:
+      - 6300
+      - -4636
+  - type: short black line
+    location:
+      - 6400
+      - -4636
+  - type: short black line
+    location:
+      - 6200
+      - -4636
+  - type: short black line
+    location:
+      - 6200
+      - -4436
+  - type: short black line
+    location:
+      - 6300
+      - -4436
+  - type: short black line
+    location:
+      - 6400
+      - -4436
+  - type: short black line col
+    location:
+      - 6500
+      - -4636
+  - type: short black line col
+    location:
+      - 6500
+      - -4536
+  - type: short black line col
+    location:
+      - 6200
+      - -4536
+  - type: short black line col
+    location:
+      - 6200
+      - -4636
+  - type: short black line
+    location:
+      - 6200
+      - -4536
+  - type: short black line
+    location:
+      - 6300
+      - -4536
+  - type: short black line
+    location:
+      - 6400
+      - -4536
+  - type: short black line
+    location:
+      - 5900
+      - -4636
+  - type: short black line
+    location:
+      - 5900
+      - -4436
+  - type: short black line
+    location:
+      - 5900
+      - -4536
+  - type: short black line
+    location:
+      - 5800
+      - -4536
+  - type: short black line
+    location:
+      - 5700
+      - -4536
+  - type: short black line
+    location:
+      - 5800
+      - -4636
+  - type: short black line
+    location:
+      - 5700
+      - -4636
+  - type: short black line
+    location:
+      - 5800
+      - -4436
+  - type: short black line
+    location:
+      - 5700
+      - -4436
+  - type: short black line col
+    location:
+      - 6000
+      - -4636
+  - type: short black line col
+    location:
+      - 6000
+      - -4536
+  - type: short black line col
+    location:
+      - 5700
+      - -4536
+  - type: short black line col
+    location:
+      - 5700
+      - -4636
+  - type: short black line col
+    location:
+      - 6100
+      - -4936
+  - type: short black line col
+    location:
+      - 6100
+      - -4986
+  - type: short black line
+    location:
+      - 6500
+      - -3936
+  - type: sad signboard
+    location:
+      - 7600
+      - -4286
+  - type: short black line
+    location:
+      - 6500
+      - -5236
+  - type: short black line
+    location:
+      - 6900
+      - -5736
+  - type: short black line
+    location:
+      - 6800
+      - -5736
+  - type: short black line
+    location:
+      - 6700
+      - -5736
+  - type: right signboard
+    location:
+      - 6500
+      - -5336
+  - type: short black line
+    location:
+      - 6100
+      - -6186
+  - type: short black line
+    location:
+      - 6150
+      - -6186
+  - type: short black line
+    location:
+      - 5700
+      - -6186
+  - type: short black line
+    location:
+      - 5650
+      - -6186
+  - type: short black line col
+    location:
+      - 5400
+      - -6536
+  - type: short black line
+    location:
+      - 5400
+      - -6536
+  - type: short black line col
+    location:
+      - 5500
+      - -6636
+  - type: short black line col
+    location:
+      - 5600
+      - -6736
+  - type: short black line
+    location:
+      - 5500
+      - -6636
+  - type: short black line
+    location:
+      - 6800
+      - -3636
+  - type: short black line col
+    location:
+      - 5300
+      - -6436
+  - type: short black line col
+    location:
+      - 5200
+      - -6336
+  - type: short black line
+    location:
+      - 5100
+      - -6236
+  - type: short black line
+    location:
+      - 5200
+      - -6336
+  - type: short black line
+    location:
+      - 5300
+      - -6436
+  - type: short black line col
+    location:
+      - 5100
+      - -6336
+  - type: short black line
+    location:
+      - 5000
+      - -6336
+obstacles:
+  - type: gear
+    location:
+      - 100
+      - 664
+  - type: gear
+    location:
+      - 100
+      - 564
+  - type: gear
+    location:
+      - 74
+      - 532
+  - type: gear
+    location:
+      - 127
+      - 539
+  - type: gear
+    location:
+      - 145
+      - 595
+  - type: gear
+    location:
+      - 132
+      - 616
+  - type: gear
+    location:
+      - 125
+      - 677
+  - type: gear
+    location:
+      - 77
+      - 699
+  - type: gear
+    location:
+      - 72
+      - 645
+  - type: gear
+    location:
+      - 64
+      - 587
+  - type: gear
+    location:
+      - 404
+      - -760
+  - type: gear
+    location:
+      - 456
+      - -761
+  - type: gear
+    location:
+      - 517
+      - -760
+  - type: gear
+    location:
+      - 577
+      - -761
+  - type: gear
+    location:
+      - 659
+      - -767
+  - type: gear
+    location:
+      - 411
+      - -816
+  - type: gear
+    location:
+      - 435
+      - -876
+  - type: gear
+    location:
+      - 476
+      - -902
+  - type: gear
+    location:
+      - 502
+      - -867
+  - type: gear
+    location:
+      - 485
+      - -816
+  - type: gear
+    location:
+      - 539
+      - -824
+  - type: gear
+    location:
+      - 560
+      - -837
+  - type: gear
+    location:
+      - 588
+      - -861
+  - type: gear
+    location:
+      - 610
+      - -886
+  - type: gear
+    location:
+      - 640
+      - -916
+  - type: gear
+    location:
+      - 699
+      - -911
+  - type: gear
+    location:
+      - 706
+      - -878
+  - type: gear
+    location:
+      - 724
+      - -838
+  - type: gear
+    location:
+      - 738
+      - -787
+  - type: gear
+    location:
+      - 620
+      - -808
+  - type: gear
+    location:
+      - 671
+      - -854
+  - type: gear
+    location:
+      - 669
+      - -818
+  - type: gear
+    location:
+      - 733
+      - -768
+  - type: gear
+    location:
+      - 757
+      - -777
+  - type: gear
+    location:
+      - 786
+      - -834
+  - type: gear
+    location:
+      - 808
+      - -877
+  - type: gear
+    location:
+      - 844
+      - -906
+  - type: gear
+    location:
+      - 880
+      - -882
+  - type: gear
+    location:
+      - 905
+      - -852
+  - type: gear
+    location:
+      - 925
+      - -795
+  - type: gear
+    location:
+      - 923
+      - -771
+  - type: gear
+    location:
+      - 814
+      - -770
+  - type: gear
+    location:
+      - 866
+      - -771
+  - type: gear
+    location:
+      - 854
+      - -828
+  - type: gear
+    location:
+      - 1215
+      - -876
+  - type: gear
+    location:
+      - 1292
+      - -883
+  - type: gear
+    location:
+      - 1372
+      - -882
+  - type: gear
+    location:
+      - 1445
+      - -877
+  - type: gear
+    location:
+      - 1521
+      - -880
+  - type: gear
+    location:
+      - 1600
+      - -869
+  - type: gear
+    location:
+      - 1243
+      - -933
+  - type: gear
+    location:
+      - 1277
+      - -984
+  - type: gear
+    location:
+      - 1319
+      - -1021
+  - type: gear
+    location:
+      - 1342
+      - -977
+  - type: gear
+    location:
+      - 1325
+      - -936
+  - type: gear
+    location:
+      - 1383
+      - -944
+  - type: gear
+    location:
+      - 1434
+      - -993
+  - type: gear
+    location:
+      - 1474
+      - -1051
+  - type: gear
+    location:
+      - 1519
+      - -1031
+  - type: gear
+    location:
+      - 1536
+      - -986
+  - type: gear
+    location:
+      - 1549
+      - -940
+  - type: gear
+    location:
+      - 1478
+      - -920
+  - type: gear
+    location:
+      - 1436
+      - -914
+  - type: gear
+    location:
+      - 1484
+      - -983
+  - type: gear
+    location:
+      - 1612
+      - -902
+  - type: gear
+    location:
+      - 1639
+      - -945
+  - type: gear
+    location:
+      - 1667
+      - -999
+  - type: gear
+    location:
+      - 1708
+      - -1035
+  - type: gear
+    location:
+      - 1763
+      - -1015
+  - type: gear
+    location:
+      - 1782
+      - -960
+  - type: gear
+    location:
+      - 1801
+      - -914
+  - type: gear
+    location:
+      - 1811
+      - -859
+  - type: gear
+    location:
+      - 1774
+      - -851
+  - type: gear
+    location:
+      - 1708
+      - -849
+  - type: gear
+    location:
+      - 1651
+      - -849
+  - type: gear
+    location:
+      - 1686
+      - -897
+  - type: gear
+    location:
+      - 1732
+      - -910
+  - type: gear
+    location:
+      - 1710
+      - -955
+  - type: gear
+    location:
+      - 2080
+      - -953
+  - type: gear
+    location:
+      - 2150
+      - -957
+  - type: gear
+    location:
+      - 2229
+      - -967
+  - type: gear
+    location:
+      - 2315
+      - -959
+  - type: gear
+    location:
+      - 2399
+      - -964
+  - type: gear
+    location:
+      - 2457
+      - -957
+  - type: gear
+    location:
+      - 2100
+      - -1003
+  - type: gear
+    location:
+      - 2119
+      - -1070
+  - type: gear
+    location:
+      - 2159
+      - -1126
+  - type: gear
+    location:
+      - 2193
+      - -1152
+  - type: gear
+    location:
+      - 2219
+      - -1113
+  - type: gear
+    location:
+      - 2240
+      - -1071
+  - type: gear
+    location:
+      - 2246
+      - -1031
+  - type: gear
+    location:
+      - 2209
+      - -1021
+  - type: gear
+    location:
+      - 2156
+      - -1002
+  - type: gear
+    location:
+      - 2181
+      - -1051
+  - type: gear
+    location:
+      - 2303
+      - -998
+  - type: gear
+    location:
+      - 2321
+      - -1071
+  - type: gear
+    location:
+      - 2456
+      - -1021
+  - type: gear
+    location:
+      - 2385
+      - -1017
+  - type: gear
+    location:
+      - 2410
+      - -1071
+  - type: gear
+    location:
+      - 2308
+      - -1102
+  - type: gear
+    location:
+      - 2350
+      - -1160
+  - type: gear
+    location:
+      - 2376
+      - -1189
+  - type: gear
+    location:
+      - 2395
+      - -1142
+  - type: gear
+    location:
+      - 2368
+      - -1112
+  - type: gear
+    location:
+      - 2519
+      - -949
+  - type: gear
+    location:
+      - 2595
+      - -954
+  - type: gear
+    location:
+      - 2494
+      - -992
+  - type: gear
+    location:
+      - 2500
+      - -1083
+  - type: gear
+    location:
+      - 2535
+      - -1153
+  - type: gear
+    location:
+      - 2585
+      - -1194
+  - type: gear
+    location:
+      - 2617
+      - -1156
+  - type: gear
+    location:
+      - 2638
+      - -1117
+  - type: gear
+    location:
+      - 2657
+      - -1076
+  - type: gear
+    location:
+      - 2675
+      - -1020
+  - type: gear
+    location:
+      - 2681
+      - -967
+  - type: gear
+    location:
+      - 2644
+      - -954
+  - type: gear
+    location:
+      - 2549
+      - -998
+  - type: gear
+    location:
+      - 2568
+      - -1041
+  - type: gear
+    location:
+      - 2587
+      - -1110
+  - type: gear
+    location:
+      - 2615
+      - -1032
+  - type: gear
+    location:
+      - -200
+      - 664
+  - type: gear
+    location:
+      - -300
+      - 664
+  - type: gear
+    location:
+      - -400
+      - 664
+  - type: gear
+    location:
+      - -500
+      - 664
+  - type: gear
+    location:
+      - -600
+      - 664
+  - type: gear
+    location:
+      - -700
+      - 664
+  - type: gear
+    location:
+      - -800
+      - 664
+  - type: gear
+    location:
+      - -900
+      - 664
+  - type: gear
+    location:
+      - -1000
+      - 664
+  - type: gear
+    location:
+      - -1100
+      - 664
+  - type: gear
+    location:
+      - -1200
+      - 664
+  - type: gear
+    location:
+      - 5149
+      - -1831
+  - type: gear
+    location:
+      - 5177
+      - -1907
+  - type: gear
+    location:
+      - 5224
+      - -1960
+  - type: gear
+    location:
+      - 5271
+      - -1970
+  - type: gear
+    location:
+      - 5325
+      - -1919
+  - type: gear
+    location:
+      - 5365
+      - -1941
+  - type: gear
+    location:
+      - 5409
+      - -1976
+  - type: gear
+    location:
+      - 5475
+      - -1932
+  - type: gear
+    location:
+      - 5482
+      - -1878
+  - type: gear
+    location:
+      - 5466
+      - -1825
+  - type: gear
+    location:
+      - 5428
+      - -1809
+  - type: gear
+    location:
+      - 5378
+      - -1819
+  - type: gear
+    location:
+      - 5315
+      - -1822
+  - type: gear
+    location:
+      - 5246
+      - -1806
+  - type: gear
+    location:
+      - 5202
+      - -1822
+  - type: gear
+    location:
+      - 5227
+      - -1882
+  - type: gear
+    location:
+      - 5265
+      - -1900
+  - type: gear
+    location:
+      - 5271
+      - -1875
+  - type: gear
+    location:
+      - 5359
+      - -1888
+  - type: gear
+    location:
+      - 5435
+      - -1900
+  - type: gear
+    location:
+      - 5419
+      - -1847
+  - type: gear
+    location:
+      - 6041
+      - -1948
+  - type: gear
+    location:
+      - 5994
+      - -1960
+  - type: gear
+    location:
+      - 5956
+      - -1907
+  - type: gear
+    location:
+      - 5943
+      - -1831
+  - type: gear
+    location:
+      - 6003
+      - -1813
+  - type: gear
+    location:
+      - 6082
+      - -1907
+  - type: gear
+    location:
+      - 6132
+      - -1938
+  - type: gear
+    location:
+      - 6173
+      - -1970
+  - type: gear
+    location:
+      - 6210
+      - -1935
+  - type: gear
+    location:
+      - 6217
+      - -1897
+  - type: gear
+    location:
+      - 6223
+      - -1847
+  - type: gear
+    location:
+      - 6198
+      - -1806
+  - type: gear
+    location:
+      - 6138
+      - -1791
+  - type: gear
+    location:
+      - 6063
+      - -1813
+  - type: gear
+    location:
+      - 6028
+      - -1866
+  - type: gear
+    location:
+      - 6069
+      - -1853
+  - type: gear
+    location:
+      - 6119
+      - -1853
+  - type: gear
+    location:
+      - 6169
+      - -1891
+  - type: gear
+    location:
+      - 7250
+      - -4036
+  - type: gear
+    location:
+      - 7350
+      - -4036
+  - type: gear
+    location:
+      - 7450
+      - -4036
+  - type: gear
+    location:
+      - 7250
+      - -4136
+  - type: gear
+    location:
+      - 7250
+      - -4236
+  - type: gear
+    location:
+      - 7250
+      - -4336
+  - type: gear
+    location:
+      - 7300
+      - -4436
+  - type: gear
+    location:
+      - 7350
+      - -4536
+  - type: gear
+    location:
+      - 7400
+      - -4436
+  - type: gear
+    location:
+      - 7450
+      - -4336
+  - type: gear
+    location:
+      - 7450
+      - -4236
+  - type: gear
+    location:
+      - 7450
+      - -4136
+  - type: gear
+    location:
+      - 7350
+      - -4136
+  - type: gear
+    location:
+      - 7350
+      - -4336
+  - type: gear
+    location:
+      - 6000
+      - -4536
+  - type: gear
+    location:
+      - 6100
+      - -4536
+  - type: gear
+    location:
+      - 6000
+      - -4636
+  - type: gear
+    location:
+      - 6100
+      - -4636
+  - type: gear
+    location:
+      - 6100
+      - -4436
+  - type: gear
+    location:
+      - 6000
+      - -4436
+  - type: gear
+    location:
+      - 6050
+      - -4736
+  - type: gear
+    location:
+      - 6000
+      - -4786
+  - type: gear
+    location:
+      - 5950
+      - -4886
+  - type: gear
+    location:
+      - 6050
+      - -4886
+  - type: gear
+    location:
+      - 6150
+      - -4886
+  - type: gear
+    location:
+      - 6100
+      - -4786
+  - type: gear
+    location:
+      - 1400
+      - 664
+  - type: gear
+    location:
+      - 1600
+      - 664
+  - type: gear
+    location:
+      - 1500
+      - 664
+  - type: gear
+    location:
+      - 1700
+      - 664
+  - type: gear
+    location:
+      - 1800
+      - 664
+  - type: gear
+    location:
+      - 2000
+      - 664
+  - type: gear
+    location:
+      - 1900
+      - 664
+  - type: gear
+    location:
+      - 2100
+      - 664
+  - type: gear
+    location:
+      - 2200
+      - 664
+  - type: gear
+    location:
+      - 2300
+      - 664
+  - type: gear
+    location:
+      - 2500
+      - 664
+  - type: gear
+    location:
+      - 2400
+      - 664
+  - type: gear
+    location:
+      - 2600
+      - 664
+  - type: gear
+    location:
+      - 2700
+      - 664
+  - type: gear
+    location:
+      - 2800
+      - 664
+  - type: gear
+    location:
+      - 2900
+      - 664
+  - type: gear
+    location:
+      - 3100
+      - 664
+  - type: gear
+    location:
+      - 3000
+      - 664
+  - type: gear
+    location:
+      - 3200
+      - 664
+  - type: gear
+    location:
+      - 3300
+      - 664
+  - type: gear
+    location:
+      - 3500
+      - 664
+  - type: gear
+    location:
+      - 3400
+      - 664
+  - type: gear
+    location:
+      - 3600
+      - 664
+  - type: gear
+    location:
+      - 3700
+      - 664
+  - type: gear
+    location:
+      - 3800
+      - 664
+  - type: gear
+    location:
+      - 3900
+      - 664
+  - type: gear
+    location:
+      - 4000
+      - 664
+  - type: gear
+    location:
+      - 4100
+      - 664
+  - type: gear
+    location:
+      - 4200
+      - 664
+  - type: gear
+    location:
+      - 4300
+      - 664
+  - type: gear
+    location:
+      - 4400
+      - 664
+  - type: gear
+    location:
+      - 4500
+      - 664
+  - type: gear
+    location:
+      - 4700
+      - 664
+  - type: gear
+    location:
+      - 4600
+      - 664
+  - type: gear
+    location:
+      - 4800
+      - 664
+  - type: gear
+    location:
+      - 5000
+      - 664
+  - type: gear
+    location:
+      - 4900
+      - 664
+  - type: gear
+    location:
+      - 5100
+      - 664
+  - type: gear
+    location:
+      - 5200
+      - 664
+  - type: gear
+    location:
+      - 5400
+      - 664
+  - type: gear
+    location:
+      - 5300
+      - 664
+  - type: gear
+    location:
+      - 5500
+      - 664
+  - type: gear
+    location:
+      - 5600
+      - 664
+  - type: gear
+    location:
+      - 5700
+      - 664
+  - type: gear
+    location:
+      - 5800
+      - 664
+  - type: gear
+    location:
+      - 5900
+      - 664
+  - type: gear
+    location:
+      - 6000
+      - 664
+  - type: gear
+    location:
+      - 6100
+      - 664
+  - type: gear
+    location:
+      - 6300
+      - 664
+  - type: gear
+    location:
+      - 6200
+      - 664
+  - type: gear
+    location:
+      - 6400
+      - 664
+  - type: gear
+    location:
+      - 6500
+      - 664
+  - type: gear
+    location:
+      - 6700
+      - 664
+  - type: gear
+    location:
+      - 6600
+      - 664
+  - type: gear
+    location:
+      - 6800
+      - 664
+  - type: gear
+    location:
+      - 6900
+      - 664
+  - type: gear
+    location:
+      - 7000
+      - 664
+  - type: gear
+    location:
+      - 7100
+      - 664
+  - type: gear
+    location:
+      - 7200
+      - 664
+  - type: gear
+    location:
+      - 7300
+      - 664
+  - type: gear
+    location:
+      - 7400
+      - 664
+  - type: gear
+    location:
+      - 7500
+      - 664
+  - type: gear
+    location:
+      - 7600
+      - 664
+  - type: gear
+    location:
+      - 7700
+      - 664
+  - type: gear
+    location:
+      - 7800
+      - 664
+  - type: gear
+    location:
+      - 7900
+      - 664
+  - type: gear
+    location:
+      - 8000
+      - 664
+  - type: gear
+    location:
+      - 8100
+      - 664
+  - type: gear
+    location:
+      - 8200
+      - 664
+  - type: gear
+    location:
+      - 8300
+      - 664
+  - type: gear
+    location:
+      - 8400
+      - 664
+  - type: gear
+    location:
+      - 8500
+      - 664
+  - type: gear
+    location:
+      - 8700
+      - 664
+  - type: gear
+    location:
+      - 8600
+      - 664
+  - type: gear
+    location:
+      - 8800
+      - 664
+  - type: gear
+    location:
+      - 8900
+      - 664
+  - type: gear
+    location:
+      - 9000
+      - 664
+  - type: gear
+    location:
+      - 9100
+      - 664
+  - type: gear
+    location:
+      - 9200
+      - 664
+  - type: gear
+    location:
+      - 9300
+      - 664
+  - type: gear
+    location:
+      - 9400
+      - 664
+  - type: gear
+    location:
+      - 9500
+      - 664
+  - type: gear
+    location:
+      - 9600
+      - 664
+  - type: gear
+    location:
+      - 9700
+      - 664
+  - type: gear
+    location:
+      - 9800
+      - 664
+  - type: gear
+    location:
+      - 9900
+      - 664
+  - type: gear
+    location:
+      - 10000
+      - 664
+  - type: gear
+    location:
+      - 10100
+      - 664
+  - type: gear
+    location:
+      - 10200
+      - 664
+  - type: gear
+    location:
+      - 7350
+      - -5436
+  - type: gear
+    location:
+      - 7350
+      - -6136
+  - type: gear
+    location:
+      - 6950
+      - -5786
+  - type: gear
+    location:
+      - 7700
+      - -5786
+  - type: gear
+    location:
+      - 7029
+      - -6022
+  - type: gear
+    location:
+      - 7631
+      - -5512
+  - type: gear
+    location:
+      - 7596
+      - -6031
+  - type: gear
+    location:
+      - 7042
+      - -5517
+  - type: gear
+    location:
+      - 7002
+      - -5574
+  - type: gear
+    location:
+      - 6954
+      - -5715
+  - type: gear
+    location:
+      - 6958
+      - -5855
+  - type: gear
+    location:
+      - 6989
+      - -5926
+  - type: gear
+    location:
+      - 7011
+      - -5961
+  - type: gear
+    location:
+      - 7086
+      - -6058
+  - type: gear
+    location:
+      - 7147
+      - -6084
+  - type: gear
+    location:
+      - 7218
+      - -6110
+  - type: gear
+    location:
+      - 7283
+      - -6132
+  - type: gear
+    location:
+      - 7433
+      - -6119
+  - type: gear
+    location:
+      - 7499
+      - -6097
+  - type: gear
+    location:
+      - 7543
+      - -6058
+  - type: gear
+    location:
+      - 7635
+      - -5974
+  - type: gear
+    location:
+      - 7662
+      - -5908
+  - type: gear
+    location:
+      - 7679
+      - -5838
+  - type: gear
+    location:
+      - 7662
+      - -5574
+  - type: gear
+    location:
+      - 7565
+      - -5468
+  - type: gear
+    location:
+      - 7508
+      - -5447
+  - type: gear
+    location:
+      - 7433
+      - -5425
+  - type: gear
+    location:
+      - 7283
+      - -5416
+  - type: gear
+    location:
+      - 7209
+      - -5416
+  - type: gear
+    location:
+      - 7134
+      - -5433
+  - type: gear
+    location:
+      - 7081
+      - -5460
+  - type: gear
+    location:
+      - 7407
+      - -5490
+  - type: gear
+    location:
+      - 7473
+      - -5504
+  - type: gear
+    location:
+      - 7552
+      - -5521
+  - type: gear
+    location:
+      - 7609
+      - -5587
+  - type: gear
+    location:
+      - 7569
+      - -5596
+  - type: gear
+    location:
+      - 7530
+      - -5596
+  - type: gear
+    location:
+      - 7596
+      - -5750
+  - type: gear
+    location:
+      - 7582
+      - -5816
+  - type: gear
+    location:
+      - 7626
+      - -5820
+  - type: gear
+    location:
+      - 7530
+      - -5847
+  - type: gear
+    location:
+      - 7574
+      - -5895
+  - type: gear
+    location:
+      - 7609
+      - -5869
+  - type: gear
+    location:
+      - 7516
+      - -5908
+  - type: gear
+    location:
+      - 7552
+      - -5974
+  - type: gear
+    location:
+      - 7582
+      - -5943
+  - type: gear
+    location:
+      - 7473
+      - -5948
+  - type: gear
+    location:
+      - 7486
+      - -5996
+  - type: gear
+    location:
+      - 7446
+      - -6027
+  - type: gear
+    location:
+      - 7415
+      - -5956
+  - type: gear
+    location:
+      - 7358
+      - -5974
+  - type: gear
+    location:
+      - 7380
+      - -6014
+  - type: gear
+    location:
+      - 7385
+      - -6053
+  - type: gear
+    location:
+      - 7301
+      - -6062
+  - type: gear
+    location:
+      - 7292
+      - -6000
+  - type: gear
+    location:
+      - 7240
+      - -5996
+  - type: gear
+    location:
+      - 7240
+      - -6044
+  - type: gear
+    location:
+      - 7187
+      - -5943
+  - type: gear
+    location:
+      - 7187
+      - -6014
+  - type: gear
+    location:
+      - 7116
+      - -5983
+  - type: gear
+    location:
+      - 7130
+      - -5921
+  - type: gear
+    location:
+      - 7042
+      - -5956
+  - type: gear
+    location:
+      - 7064
+      - -5869
+  - type: gear
+    location:
+      - 7002
+      - -5829
+  - type: gear
+    location:
+      - 7051
+      - -5785
+  - type: gear
+    location:
+      - 7116
+      - -5842
+  - type: gear
+    location:
+      - 7002
+      - -5754
+  - type: gear
+    location:
+      - 7029
+      - -5688
+  - type: gear
+    location:
+      - 7081
+      - -5745
+  - type: gear
+    location:
+      - 7152
+      - -5767
+  - type: gear
+    location:
+      - 7112
+      - -5679
+  - type: gear
+    location:
+      - 7178
+      - -5715
+  - type: gear
+    location:
+      - 7666
+      - -5767
+  - type: gear
+    location:
+      - 7710
+      - -5750
+  - type: gear
+    location:
+      - 7191
+      - -5847
+  - type: gear
+    location:
+      - 7262
+      - -5908
+  - type: gear
+    location:
+      - 7305
+      - -5921
+  - type: gear
+    location:
+      - 7389
+      - -5869
+  - type: gear
+    location:
+      - 7468
+      - -5855
+  - type: gear
+    location:
+      - 7503
+      - -5763
+  - type: gear
+    location:
+      - 7525
+      - -5737
+  - type: gear
+    location:
+      - 7204
+      - -5701
+  - type: gear
+    location:
+      - 7275
+      - -5715
+  - type: gear
+    location:
+      - 7345
+      - -5715
+  - type: gear
+    location:
+      - 7424
+      - -5723
+  - type: gear
+    location:
+      - 7477
+      - -5723
+  - type: gear
+    location:
+      - 7222
+      - -5785
+  - type: gear
+    location:
+      - 7283
+      - -5820
+  - type: gear
+    location:
+      - 7341
+      - -5842
+  - type: gear
+    location:
+      - 7389
+      - -5785
+  - type: gear
+    location:
+      - 7455
+      - -5803
+  - type: gear
+    location:
+      - 7310
+      - -5767
+  - type: gear
+    location:
+      - 7130
+      - -5534
+  - type: gear
+    location:
+      - 7200
+      - -5517
+  - type: gear
+    location:
+      - 7270
+      - -5486
+  - type: gear
+    location:
+      - 7332
+      - -5530
+  - type: gear
+    location:
+      - 7433
+      - -5570
+  - type: gear
+    location:
+      - 7301
+      - -5539
+  - type: gear
+    location:
+      - 7240
+      - -5556
+  - type: gear
+    location:
+      - 7402
+      - -5561
+  - type: gear
+    location:
+      - 5800
+      - -6036
+  - type: gear
+    location:
+      - 5900
+      - -6036
+  - type: gear
+    location:
+      - 6000
+      - -6036
+  - type: gear
+    location:
+      - 6000
+      - -6136
+  - type: gear
+    location:
+      - 6000
+      - -6236
+  - type: gear
+    location:
+      - 6000
+      - -6336
+  - type: gear
+    location:
+      - 5800
+      - -6136
+  - type: gear
+    location:
+      - 5800
+      - -6236
+  - type: gear
+    location:
+      - 5800
+      - -6336
+  - type: gear
+    location:
+      - 5950
+      - -6436
+  - type: gear
+    location:
+      - 5850
+      - -6436
+  - type: gear
+    location:
+      - 5900
+      - -6536
+  - type: gear
+    location:
+      - 5900
+      - -6236
+  - type: gear
+    location:
+      - 5900
+      - -6136
+on off obstacles: []
+bullet rotators: []
+flip gravity: []
+speed:
+  - type: right fast
+    location:
+      - 5600
+      - -2036
+  - type: right fast
+    location:
+      - 5600
+      - -2136
+  - type: right fast
+    location:
+      - 5600
+      - -2236
+  - type: right fast
+    location:
+      - 5600
+      - -2286
+  - type: right fast
+    location:
+      - 5700
+      - -2286
+  - type: right fast
+    location:
+      - 5800
+      - -2286
+  - type: right fast
+    location:
+      - 5850
+      - -2286
+  - type: right fast
+    location:
+      - 5850
+      - -2236
+  - type: right fast
+    location:
+      - 5850
+      - -2136
+  - type: right fast
+    location:
+      - 5850
+      - -2036
+  - type: right
+    location:
+      - 7350
+      - -4236
+  - type: left fast
+    location:
+      - 6200
+      - -4636
+  - type: left fast
+    location:
+      - 6300
+      - -4636
+  - type: left fast
+    location:
+      - 6400
+      - -4636
+  - type: left fast
+    location:
+      - 6200
+      - -4536
+  - type: left fast
+    location:
+      - 6300
+      - -4536
+  - type: left fast
+    location:
+      - 6400
+      - -4536
+  - type: left
+    location:
+      - 5700
+      - -4636
+  - type: left
+    location:
+      - 5800
+      - -4636
+  - type: left
+    location:
+      - 5900
+      - -4636
+  - type: left
+    location:
+      - 5900
+      - -4536
+  - type: left
+    location:
+      - 5800
+      - -4536
+  - type: left
+    location:
+      - 5700
+      - -4536
+  - type: right
+    location:
+      - 5900
+      - -6336
+slow:
+  - type: red
+    location:
+      - 161
+      - 634
+    size:
+      - 12
+      - 10
+  - type: red
+    location:
+      - 161
+      - 616
+    size:
+      - 19
+      - 29
+  - type: red
+    location:
+      - 3217
+      - -1240
+    size:
+      - 84
+      - 12
+  - type: red
+    location:
+      - 3242
+      - -1134
+    size:
+      - 24
+      - 95
+  - type: red
+    location:
+      - 3296
+      - -1302
+    size:
+      - 14
+      - 14
+  - type: red
+    location:
+      - 3284
+      - -1278
+    size:
+      - 20
+      - 7
+  - type: red
+    location:
+      - 5350
+      - -2236
+    size:
+      - 100
+      - 300
+  - type: red
+    location:
+      - 5400
+      - -2436
+    size:
+      - 150
+      - 200
+  - type: red
+    location:
+      - 5500
+      - -2486
+    size:
+      - 550
+      - 100
+  - type: red
+    location:
+      - 6000
+      - -2436
+    size:
+      - 100
+      - 300
+  - type: red
+    location:
+      - 6050
+      - -2186
+    size:
+      - 100
+      - 250
+  - type: red
+    location:
+      - 7300
+      - -3936
+    size:
+      - 200
+      - 100
+  - type: red
+    location:
+      - 7350
+      - -3836
+    size:
+      - 50
+      - 100
+  - type: red
+    location:
+      - 7400
+      - -3836
+    size:
+      - 50
+      - 100
+  - type: red
+    location:
+      - 7400
+      - -3736
+    size:
+      - 50
+      - 50
+  - type: red
+    location:
+      - 7855
+      - -5640
+    size:
+      - 180
+      - 44
+  - type: red
+    location:
+      - 8013
+      - -5653
+    size:
+      - 110
+      - 40
+  - type: red
+    location:
+      - 8097
+      - -5719
+    size:
+      - 48
+      - 66
+  - type: red
+    location:
+      - 8088
+      - -5772
+    size:
+      - 53
+      - 57
+  - type: red
+    location:
+      - 7996
+      - -5838
+    size:
+      - 92
+      - 66
+  - type: red
+    location:
+      - 8053
+      - -5785
+    size:
+      - 48
+      - 22
+  - type: red
+    location:
+      - 7780
+      - -5882
+    size:
+      - 220
+      - 57
+  - type: red
+    location:
+      - 7363
+      - -5948
+    size:
+      - 396
+      - 62
+  - type: red
+    location:
+      - 7714
+      - -5904
+    size:
+      - 70
+      - 53
+  - type: red
+    location:
+      - 6919
+      - -5912
+    size:
+      - 444
+      - 62
+  - type: red
+    location:
+      - 6800
+      - -5851
+    size:
+      - 119
+      - 35
+  - type: red
+    location:
+      - 6730
+      - -5662
+    size:
+      - 123
+      - 66
+  - type: red
+    location:
+      - 6686
+      - -5732
+    size:
+      - 62
+      - 75
+  - type: red
+    location:
+      - 6712
+      - -5816
+    size:
+      - 53
+      - 97
+  - type: red
+    location:
+      - 6756
+      - -5855
+    size:
+      - 44
+      - 66
+  - type: red
+    location:
+      - 6835
+      - -5614
+    size:
+      - 220
+      - 53
+  - type: red
+    location:
+      - 7046
+      - -5583
+    size:
+      - 185
+      - 57
+  - type: red
+    location:
+      - 7042
+      - -5614
+    size:
+      - 167
+      - 62
+  - type: red
+    location:
+      - 7565
+      - -5636
+    size:
+      - 303
+      - 53
+  - type: red
+    location:
+      - 7297
+      - -5609
+    size:
+      - 119
+      - 57
+  - type: red
+    location:
+      - 7213
+      - -5592
+    size:
+      - 101
+      - 44
+  - type: red
+    location:
+      - 7402
+      - -5614
+    size:
+      - 180
+      - 40
+  - type: red
+    location:
+      - 5829
+      - -5951
+    size:
+      - 238
+      - 34
+  - type: red
+    location:
+      - 5905
+      - -5929
+    size:
+      - 140
+      - 49
+  - type: red
+    location:
+      - 5943
+      - -5902
+    size:
+      - 53
+      - 79
+  - type: red
+    location:
+      - 5958
+      - -5823
+    size:
+      - 19
+      - 61
+  - type: red
+    location:
+      - 5864
+      - -5917
+    size:
+      - 76
+      - 49
+  - type: red
+    location:
+      - 5894
+      - -5887
+    size:
+      - 76
+      - 45
+  - type: red
+    location:
+      - 5924
+      - -5853
+    size:
+      - 38
+      - 76
+  - type: red
+    location:
+      - 5966
+      - -5899
+    size:
+      - 76
+      - 38
+  - type: red
+    location:
+      - 5969
+      - -5834
+    size:
+      - 26
+      - 117
+  - type: red
+    location:
+      - 5981
+      - -5891
+    size:
+      - 26
+      - 83
+disappearing: []
+jumpers:
+  - type: yellow
+    location:
+      - 4300
+      - -1536
+  - type: yellow
+    location:
+      - 4600
+      - -1436
+  - type: yellow
+    location:
+      - 4700
+      - -1736
+  - type: yellow
+    location:
+      - 5000
+      - -1836
+  - type: yellow
+    location:
+      - 5700
+      - -2036
+  - type: yellow
+    location:
+      - 5700
+      - -2136
+  - type: yellow
+    location:
+      - 5700
+      - -2186
+  - type: yellow
+    location:
+      - 5750
+      - -2186
+  - type: yellow
+    location:
+      - 5750
+      - -2136
+  - type: yellow
+    location:
+      - 5750
+      - -2036
+buttons:
+  - type: red
+    location:
+      - 3154
+      - -1239
+  - type: green
+    location:
+      - 3110
+      - -1171
+launchers: []
+teleports: []
+low gravity:
+  - location:
+      - 0
+      - -236
+    size:
+      - 100
+      - 100
+  - location:
+      - 200
+      - -236
+    size:
+      - 100
+      - 100
+  - location:
+      - 200
+      - -36
+    size:
+      - 100
+      - 100
+  - location:
+      - 200
+      - 164
+    size:
+      - 100
+      - 100
+  - location:
+      - 0
+      - 164
+    size:
+      - 100
+      - 100
+  - location:
+      - 0
+      - 364
+    size:
+      - 100
+      - 100
+  - location:
+      - 200
+      - 364
+    size:
+      - 100
+      - 100
+  - location:
+      - 0
+      - -36
+    size:
+      - 100
+      - 100
+  - location:
+      - 3242
+      - -1167
+    size:
+      - 78
+      - 37
+  - location:
+      - 3302
+      - -1265
+    size:
+      - 34
+      - 112
+  - location:
+      - 3280
+      - -1328
+    size:
+      - 62
+      - 73
+  - location:
+      - 3150
+      - -1436
+    size:
+      - 50
+      - 50
+  - location:
+      - 3100
+      - -1386
+    size:
+      - 50
+      - 50
+  - location:
+      - 3050
+      - -1336
+    size:
+      - 50
+      - 200
+  - location:
+      - 5550
+      - -2386
+    size:
+      - 50
+      - 150
+  - location:
+      - 5600
+      - -2336
+    size:
+      - 400
+      - 50
+  - location:
+      - 5600
+      - -2386
+    size:
+      - 400
+      - 50
+  - location:
+      - 5950
+      - -2286
+    size:
+      - 50
+      - 200
+  - location:
+      - 6000
+      - -2136
+    size:
+      - 50
+      - 200
+  - location:
+      - 5950
+      - -2086
+    size:
+      - 50
+      - 150
+  - location:
+      - 5450
+      - -2236
+    size:
+      - 150
+      - 300
+  - location:
+      - 5786
+      - -2866
+    size:
+      - 274
+      - 80
+  - location:
+      - 6301
+      - -2899
+    size:
+      - 285
+      - 99
+  - location:
+      - 6783
+      - -3059
+    size:
+      - 113
+      - 252
+  - location:
+      - 7082
+      - -2917
+    size:
+      - 292
+      - 117
+  - location:
+      - 6388
+      - -2738
+    size:
+      - 29
+      - 80
+  - location:
+      - 6199
+      - -2698
+    size:
+      - 36
+      - 51
+  - location:
+      - 5980
+      - -2669
+    size:
+      - 26
+      - 29
+  - location:
+      - 5695
+      - -3275
+    size:
+      - 814
+      - 259
+  - location:
+      - 6713
+      - -3373
+    size:
+      - 602
+      - 186
+  - location:
+      - 7556
+      - -3064
+    size:
+      - 84
+      - 224
+  - location:
+      - 7622
+      - -3310
+    size:
+      - 53
+      - 62
+  - location:
+      - 7341
+      - -2677
+    size:
+      - 277
+      - 31
+  - location:
+      - 3900
+      - -5736
+    size:
+      - 4000
+      - 2200
+  - location:
+      - 8400
+      - -7636
+    size:
+      - 1100
+      - 1600
+  - location:
+      - 7900
+      - -5536
+    size:
+      - 1400
+      - 2000
+  - location:
+      - 9200
+      - -6036
+    size:
+      - 300
+      - 1300
+  - location:
+      - 9300
+      - -4736
+    size:
+      - 200
+      - 1200
+  - location:
+      - 5300
+      - -7636
+    size:
+      - 3100
+      - 800
+  - location:
+      - 3900
+      - -7636
+    size:
+      - 1400
+      - 300
+  - location:
+      - 6100
+      - -6836
+    size:
+      - 2300
+      - 1150
+  - location:
+      - 7850
+      - -6036
+    size:
+      - 1350
+      - 550
+  - location:
+      - 3900
+      - -8386
+    size:
+      - 4950
+      - 750
+  - location:
+      - 8850
+      - -7736
+    size:
+      - 650
+      - 100
+  - location:
+      - 8850
+      - -8386
+    size:
+      - 650
+      - 650
+  - location:
+      - 3900
+      - -7336
+    size:
+      - 2200
+      - 1600
+chase areas: []

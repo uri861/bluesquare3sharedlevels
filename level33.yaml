@@ -1,0 +1,1602 @@
+background: (1, 1, 1)
+player:
+  size:
+    - 80
+    - 80
+  speed: 10
+  jump speed: 30
+  gravity: 1.5
+  die sound: sound\die sound.mp3
+  location:
+    - -1300
+    - 684
+  images:
+    regular: graphics\character.png
+    right: graphics\right character.png
+    left: graphics\left character.png
+    jump: graphics\jump character.png
+    die: graphics\die character.png
+monster:
+  location:
+    - 10000
+    - 584
+  size:
+    - 80
+    - 80
+  gravity: 0.1
+  speed: 5
+  jump speed: 30
+  die sound: sound\die sound.mp3
+  images:
+    regular: graphics\monster.png
+    right: graphics\monster right.png
+    left: graphics\monster left.png
+    jump: graphics\monster jump.png
+    die: graphics\die monster.png
+  horns:
+    image: graphics\monster horns.png
+    size:
+      - 107
+      - 50
+    relative location:
+      - -13
+      - -35
+gun:
+  image: graphics\gun.png
+  location:
+    - 5953
+    - -3761
+  size:
+    - 95
+    - 75
+  price: 72
+  strength: 10
+  bullet speed: 15
+  bullet image: graphics\bullet.png
+checkpoints:
+  green flag image: graphics\green flag.png
+  red flag image: graphics\red flag.png
+  sound: sound\ping.mp3
+  locations:
+    - - 1400
+      - 464
+    - - 2650
+      - -3236
+    - - 3500
+      - -3236
+    - - 300
+      - -436
+    - - 2500
+      - -3636
+    - - 7300
+      - 664
+    - - 8900
+      - 664
+coins:
+  image: graphics\coin.png
+  size:
+    - 50
+    - 50
+  sound: sound\cha-ching.mp3
+  locations:
+    - - 1525
+      - 389
+    - - 1825
+      - 189
+    - - 2125
+      - -11
+    - - 2225
+      - -211
+    - - 2425
+      - -411
+    - - 2625
+      - -861
+    - - 3025
+      - -111
+    - - 3025
+      - -11
+    - - 3025
+      - -61
+    - - 3025
+      - -161
+    - - 2975
+      - -211
+    - - 2975
+      - -161
+    - - 2975
+      - -111
+    - - -75
+      - 389
+    - - -25
+      - 189
+    - - -25
+      - 89
+    - - 75
+      - -61
+    - - 25
+      - -111
+    - - -75
+      - -311
+    - - -25
+      - -411
+    - - 75
+      - -211
+    - - -25
+      - -511
+    - - -25
+      - -661
+    - - 25
+      - -711
+    - - 75
+      - -811
+    - - 125
+      - -1011
+    - - 175
+      - -1061
+    - - 275
+      - -1061
+    - - 375
+      - -1111
+    - - 475
+      - -1061
+    - - 2625
+      - -1161
+    - - 2625
+      - -1511
+    - - 2625
+      - -1861
+    - - 2625
+      - -2211
+    - - 2625
+      - -2561
+    - - 2625
+      - -2961
+    - - 1475
+      - -3461
+    - - 1525
+      - -3461
+    - - 1575
+      - -3461
+    - - 1625
+      - -3461
+    - - 1675
+      - -3461
+    - - 3125
+      - -3611
+    - - 2825
+      - -3411
+    - - 2925
+      - -3411
+    - - 3025
+      - -3511
+    - - 3975
+      - -3311
+    - - 525
+      - 489
+    - - 2725
+      - -3611
+    - - 2625
+      - -3611
+    - - 5525
+      - -3561
+    - - 1375
+      - -411
+    - - 1375
+      - -361
+    - - 1375
+      - -311
+    - - 1375
+      - -261
+    - - 1375
+      - -211
+    - - 1375
+      - -161
+    - - 1375
+      - -111
+    - - 2675
+      - -3611
+    - - 2775
+      - -3611
+    - - 2875
+      - -3611
+    - - 2825
+      - -3611
+    - - 2975
+      - -3661
+    - - 2925
+      - -3611
+    - - 3075
+      - -3561
+    - - 3825
+      - -3211
+    - - 3725
+      - -3211
+    - - 2875
+      - -3411
+    - - 2775
+      - -3411
+    - - 2725
+      - -3411
+    - - 2975
+      - -3411
+    - - 3025
+      - -3461
+    - - 3025
+      - -3411
+coins that slows the monster:
+  image: graphics\red coin.png
+  size:
+    - 81
+    - 81
+  sound: sound\cha-ching.mp3
+  speed down: 4
+  locations: []
+boxes:
+  - type: single box
+    location:
+      - -100
+      - 664
+  - type: single box
+    location:
+      - -50
+      - 564
+  - type: single box
+    location:
+      - 0
+      - 414
+  - type: single box
+    location:
+      - 50
+      - 264
+  - type: single box
+    location:
+      - 100
+      - 114
+  - type: single box
+    location:
+      - 150
+      - -86
+  - type: single box
+    location:
+      - 150
+      - -186
+  - type: single box
+    location:
+      - 200
+      - -286
+  - type: single box
+    location:
+      - 250
+      - -786
+  - type: single box
+    location:
+      - 250
+      - -886
+  - type: single box
+    location:
+      - 300
+      - -986
+  - type: single box
+    location:
+      - 400
+      - -986
+  - type: single box
+    location:
+      - 50
+      - 14
+  - type: single box
+    location:
+      - 150
+      - -386
+  - type: single box
+    location:
+      - 150
+      - -686
+  - type: log
+    location:
+      - -1500
+      - 414
+  - type: single box
+    location:
+      - 1300
+      - 564
+  - type: single box
+    location:
+      - 1400
+      - 564
+  - type: sticky box
+    location:
+      - 2950
+      - 114
+  - type: sticky box
+    location:
+      - 2600
+      - -1286
+  - type: sticky box
+    location:
+      - 2600
+      - -1636
+  - type: sticky box
+    location:
+      - 2600
+      - -1986
+  - type: sticky box
+    location:
+      - 2600
+      - -2336
+  - type: sticky box
+    location:
+      - 2600
+      - -2686
+  - type: single box
+    location:
+      - 2600
+      - -3136
+  - type: single box
+    location:
+      - 2700
+      - -3536
+  - type: single box
+    location:
+      - 2600
+      - -3536
+  - type: single box
+    location:
+      - 2500
+      - -3536
+  - type: single box
+    location:
+      - 2400
+      - -3536
+  - type: single box
+    location:
+      - 2300
+      - -3536
+  - type: single box
+    location:
+      - 2200
+      - -3536
+  - type: single box
+    location:
+      - 2100
+      - -3536
+  - type: single box
+    location:
+      - 2000
+      - -3536
+  - type: single box
+    location:
+      - 1900
+      - -3536
+  - type: single box
+    location:
+      - 1800
+      - -3536
+  - type: single box
+    location:
+      - 1700
+      - -3536
+  - type: single box
+    location:
+      - 1600
+      - -3536
+  - type: single box
+    location:
+      - 2800
+      - -3536
+  - type: single box
+    location:
+      - 2900
+      - -3536
+  - type: single box
+    location:
+      - 1500
+      - -3536
+  - type: laser left
+    location:
+      - 1950
+      - -3736
+  - type: laser right
+    location:
+      - 2150
+      - -3736
+  - type: single box
+    location:
+      - 500
+      - 564
+  - type: left signboard
+    location:
+      - 2900
+      - -3636
+  - type: right signboard
+    location:
+      - 1700
+      - -3636
+  - type: single box
+    location:
+      - 3300
+      - -3136
+  - type: single box
+    location:
+      - 3400
+      - -3136
+  - type: sticky box
+    location:
+      - 5150
+      - -3486
+  - type: single box
+    location:
+      - 3200
+      - -3136
+  - type: single box
+    location:
+      - 3100
+      - -3136
+  - type: single box
+    location:
+      - 3000
+      - -3136
+  - type: laser up
+    location:
+      - 700
+      - -836
+  - type: laser down
+    location:
+      - 700
+      - 164
+  - type: single box
+    location:
+      - 1500
+      - 564
+  - type: down green arrow
+    location:
+      - 6200
+      - -3636
+  - type: down green arrow
+    location:
+      - 6400
+      - -3136
+  - type: down green arrow
+    location:
+      - 6600
+      - -2536
+  - type: down green arrow
+    location:
+      - 6700
+      - -1936
+  - type: down green arrow
+    location:
+      - 6900
+      - -1436
+  - type: down green arrow
+    location:
+      - 7100
+      - -836
+  - type: down green arrow
+    location:
+      - 7200
+      - -336
+  - type: down green arrow
+    location:
+      - 7200
+      - 164
+  - type: right signboard
+    location:
+      - 7500
+      - 664
+  - type: single box
+    location:
+      - 9300
+      - 664
+  - type: single box
+    location:
+      - 9400
+      - 664
+  - type: single box
+    location:
+      - 9500
+      - 664
+  - type: single box
+    location:
+      - 9600
+      - 664
+  - type: single box
+    location:
+      - 9700
+      - 664
+  - type: single box
+    location:
+      - 9800
+      - 664
+  - type: single box
+    location:
+      - 9900
+      - 664
+  - type: single box
+    location:
+      - 10000
+      - 664
+  - type: laser up
+    location:
+      - 9300
+      - 164
+  - type: laser up
+    location:
+      - 9400
+      - 164
+  - type: laser up
+    location:
+      - 9500
+      - 164
+  - type: laser up
+    location:
+      - 9600
+      - 164
+  - type: laser up
+    location:
+      - 9700
+      - 164
+  - type: laser up
+    location:
+      - 9800
+      - 164
+  - type: laser up
+    location:
+      - 9900
+      - 164
+  - type: laser up
+    location:
+      - 10000
+      - 164
+  - type: laser up
+    location:
+      - 9250
+      - 164
+  - type: laser up
+    location:
+      - 9350
+      - 164
+  - type: laser up
+    location:
+      - 9450
+      - 164
+  - type: laser up
+    location:
+      - 9550
+      - 164
+  - type: laser up
+    location:
+      - 9650
+      - 164
+  - type: laser up
+    location:
+      - 9750
+      - 164
+  - type: laser up
+    location:
+      - 9850
+      - 164
+  - type: laser up
+    location:
+      - 9950
+      - 164
+  - type: sticky box
+    location:
+      - - 1300
+        - 414
+      - - 3050
+        - 414
+  - type: right signboard
+    location:
+      - -1100
+      - 664
+  - type: single box
+    location:
+      - 5950
+      - -3686
+  - type: down green arrow
+    location:
+      - 400
+      - -336
+  - type: right signboard
+    location:
+      - 400
+      - -1086
+  - type: down green arrow
+    location:
+      - 950
+      - -1086
+  - type: down green arrow
+    location:
+      - 1100
+      - -736
+  - type: down green arrow
+    location:
+      - 1250
+      - -236
+  - type: down green arrow
+    location:
+      - 2981
+      - -729
+obstacles:
+  - type: red gear
+    location:
+      - 250
+      - -536
+  - type: gear
+    location:
+      - 0
+      - 664
+  - type: gear
+    location:
+      - 100
+      - 664
+  - type: gear
+    location:
+      - 200
+      - 664
+  - type: gear
+    location:
+      - 300
+      - 664
+  - type: gear
+    location:
+      - 500
+      - 664
+  - type: gear
+    location:
+      - 400
+      - 664
+  - type: gear
+    location:
+      - 600
+      - 664
+  - type: gear
+    location:
+      - 700
+      - 664
+  - type: gear
+    location:
+      - 800
+      - 664
+  - type: gear
+    location:
+      - 900
+      - 664
+  - type: gear
+    location:
+      - 1000
+      - 664
+  - type: gear
+    location:
+      - 1100
+      - 664
+  - type: gear
+    location:
+      - 1200
+      - 664
+  - type: gear
+    location:
+      - 1300
+      - 664
+  - type: gear
+    location:
+      - 1400
+      - 664
+  - type: gear
+    location:
+      - 1500
+      - 664
+  - type: gear
+    location:
+      - 1600
+      - 664
+  - type: gear
+    location:
+      - 1800
+      - 664
+  - type: gear
+    location:
+      - 1700
+      - 664
+  - type: gear
+    location:
+      - 1900
+      - 664
+  - type: gear
+    location:
+      - 2000
+      - 664
+  - type: gear
+    location:
+      - 2100
+      - 664
+  - type: gear
+    location:
+      - 2200
+      - 664
+  - type: gear
+    location:
+      - 2300
+      - 664
+  - type: gear
+    location:
+      - 2400
+      - 664
+  - type: gear
+    location:
+      - 2600
+      - 664
+  - type: gear
+    location:
+      - 2500
+      - 664
+  - type: gear
+    location:
+      - 2700
+      - 664
+  - type: gear
+    location:
+      - 2800
+      - 664
+  - type: gear
+    location:
+      - 2900
+      - 664
+  - type: gear
+    location:
+      - 3000
+      - 664
+  - type: gear
+    location:
+      - 3100
+      - 664
+  - type: gear
+    location:
+      - 3200
+      - 664
+  - type: gear
+    location:
+      - 3300
+      - 664
+  - type: gear
+    location:
+      - 3500
+      - 664
+  - type: gear
+    location:
+      - 3400
+      - 664
+  - type: gear
+    location:
+      - 3600
+      - 664
+  - type: gear
+    location:
+      - -1500
+      - 614
+  - type: gear
+    location:
+      - -1500
+      - 514
+  - type: gear
+    location:
+      - -1500
+      - 414
+  - type: gear
+    location:
+      - 3200
+      - -3936
+  - type: gear
+    location:
+      - 3100
+      - -3936
+  - type: gear
+    location:
+      - 3000
+      - -3936
+  - type: gear
+    location:
+      - 3300
+      - -3936
+  - type: gear
+    location:
+      - 3400
+      - -3936
+  - type: gear
+    location:
+      - 3500
+      - -3936
+  - type: gear
+    location:
+      - 3600
+      - -3936
+  - type: gear
+    location:
+      - 2900
+      - -3936
+  - type: gear
+    location:
+      - 3700
+      - -3936
+  - type: short vertical laser
+    location:
+      - 1500
+      - -3636
+  - type: short vertical laser
+    location:
+      - 1500
+      - -3736
+  - type: short vertical laser
+    location:
+      - 1500
+      - -3836
+  - type: short vertical laser
+    location:
+      - 1500
+      - -3936
+  - type: short vertical laser
+    location:
+      - 1500
+      - -4036
+  - type: short laser
+    location:
+      - 2000
+      - -3686
+  - type: short laser
+    location:
+      - 2100
+      - -3686
+  - type: red gear
+    location:
+      - 1200
+      - -3636
+  - type: red gear
+    location:
+      - 1100
+      - -3636
+  - type: gear
+    location:
+      - - 2050
+        - -3586
+      - - 2050
+        - -3786
+  - type: gear
+    location:
+      - 3800
+      - -3936
+  - type: gear
+    location:
+      - 3900
+      - -3936
+  - type: gear
+    location:
+      - 4100
+      - -3936
+  - type: gear
+    location:
+      - 4000
+      - -3936
+  - type: gear
+    location:
+      - 4200
+      - -3936
+  - type: gear
+    location:
+      - 4300
+      - -3936
+  - type: gear
+    location:
+      - 4400
+      - -3936
+  - type: gear
+    location:
+      - 4500
+      - -3936
+  - type: gear
+    location:
+      - 4600
+      - -3936
+  - type: gear
+    location:
+      - 4700
+      - -3936
+  - type: gear
+    location:
+      - 4800
+      - -3936
+  - type: gear
+    location:
+      - 4900
+      - -3936
+  - type: gear
+    location:
+      - 5000
+      - -3936
+  - type: gear
+    location:
+      - 5100
+      - -3936
+  - type: gear
+    location:
+      - 5200
+      - -3936
+  - type: gear
+    location:
+      - 5300
+      - -3936
+  - type: short laser
+    location:
+      - 5950
+      - -3386
+  - type: red gear
+    location:
+      - -200
+      - -1136
+  - type: red gear
+    location:
+      - -200
+      - -1236
+  - type: red gear
+    location:
+      - -200
+      - -1336
+  - type: gear
+    location:
+      - 500
+      - -886
+  - type: gear
+    location:
+      - 600
+      - -886
+  - type: short vertical laser
+    location:
+      - 750
+      - -786
+  - type: short vertical laser
+    location:
+      - 750
+      - -686
+  - type: short vertical laser
+    location:
+      - 750
+      - -586
+  - type: short vertical laser
+    location:
+      - 750
+      - -486
+  - type: short vertical laser
+    location:
+      - 750
+      - -386
+  - type: short vertical laser
+    location:
+      - 750
+      - -286
+  - type: short vertical laser
+    location:
+      - 750
+      - -236
+  - type: short vertical laser
+    location:
+      - 750
+      - -186
+  - type: short vertical laser
+    location:
+      - 750
+      - -86
+  - type: short vertical laser
+    location:
+      - 750
+      - 14
+  - type: short vertical laser
+    location:
+      - 750
+      - 114
+  - type: gear
+    location:
+      - 1250
+      - -586
+  - type: gear
+    location:
+      - 1250
+      - -686
+  - type: gear
+    location:
+      - 1350
+      - -686
+  - type: gear
+    location:
+      - 1450
+      - -686
+  - type: gear
+    location:
+      - 1450
+      - -586
+  - type: gear
+    location:
+      - 1500
+      - -486
+  - type: gear
+    location:
+      - 1200
+      - -486
+  - type: gear
+    location:
+      - 3700
+      - 664
+  - type: gear
+    location:
+      - 3800
+      - 664
+  - type: gear
+    location:
+      - 3900
+      - 664
+  - type: gear
+    location:
+      - 4100
+      - 664
+  - type: gear
+    location:
+      - 4000
+      - 664
+  - type: gear
+    location:
+      - 4200
+      - 664
+  - type: gear
+    location:
+      - 4300
+      - 664
+  - type: gear
+    location:
+      - 4400
+      - 664
+  - type: gear
+    location:
+      - 4500
+      - 664
+  - type: gear
+    location:
+      - 4600
+      - 664
+  - type: gear
+    location:
+      - 4700
+      - 664
+  - type: gear
+    location:
+      - 4800
+      - 664
+  - type: gear
+    location:
+      - 5000
+      - 664
+  - type: gear
+    location:
+      - 4900
+      - 664
+  - type: gear
+    location:
+      - 5100
+      - 664
+  - type: gear
+    location:
+      - 5200
+      - 664
+  - type: gear
+    location:
+      - 5300
+      - 664
+  - type: gear
+    location:
+      - 5400
+      - 664
+  - type: gear
+    location:
+      - 5500
+      - 664
+  - type: gear
+    location:
+      - 5600
+      - 664
+  - type: gear
+    location:
+      - 5700
+      - 664
+  - type: gear
+    location:
+      - 5800
+      - 664
+  - type: gear
+    location:
+      - 5900
+      - 664
+  - type: gear
+    location:
+      - 6000
+      - 664
+  - type: gear
+    location:
+      - 6100
+      - 664
+  - type: gear
+    location:
+      - 6200
+      - 664
+  - type: gear
+    location:
+      - 6300
+      - 664
+  - type: gear
+    location:
+      - 6500
+      - 664
+  - type: gear
+    location:
+      - 6400
+      - 664
+  - type: gear
+    location:
+      - 6600
+      - 664
+  - type: gear
+    location:
+      - 6700
+      - 664
+  - type: gear
+    location:
+      - 6800
+      - 664
+  - type: gear
+    location:
+      - 6900
+      - 664
+  - type: short laser
+    location:
+      - 9350
+      - 664
+  - type: short laser
+    location:
+      - 9300
+      - 664
+  - type: gear
+    location:
+      - 9200
+      - 664
+  - type: gear
+    location:
+      - 9200
+      - 564
+  - type: gear
+    location:
+      - 9200
+      - 464
+  - type: gear
+    location:
+      - 9200
+      - 364
+  - type: gear
+    location:
+      - 9200
+      - 264
+  - type: gear
+    location:
+      - 9200
+      - 164
+  - type: gear
+    location:
+      - 9200
+      - -36
+  - type: gear
+    location:
+      - 9200
+      - 64
+  - type: gear
+    location:
+      - 9200
+      - -136
+  - type: gear
+    location:
+      - 9200
+      - -336
+  - type: gear
+    location:
+      - 9200
+      - -236
+  - type: gear
+    location:
+      - 9200
+      - -436
+  - type: gear
+    location:
+      - 9200
+      - -536
+  - type: gear
+    location:
+      - 9200
+      - -636
+  - type: gear
+    location:
+      - 9200
+      - -736
+  - type: gear
+    location:
+      - 9200
+      - -836
+  - type: gear
+    location:
+      - 9200
+      - -936
+  - type: gear
+    location:
+      - 10100
+      - 664
+  - type: gear
+    location:
+      - 10100
+      - 464
+  - type: gear
+    location:
+      - 10100
+      - 564
+  - type: gear
+    location:
+      - 10100
+      - 364
+  - type: gear
+    location:
+      - 10100
+      - 264
+  - type: gear
+    location:
+      - 10100
+      - 164
+  - type: gear
+    location:
+      - 10100
+      - 64
+  - type: gear
+    location:
+      - 10100
+      - -136
+  - type: gear
+    location:
+      - 10100
+      - -36
+  - type: gear
+    location:
+      - 10100
+      - -236
+  - type: gear
+    location:
+      - 10100
+      - -336
+  - type: gear
+    location:
+      - 10100
+      - -536
+  - type: gear
+    location:
+      - 10100
+      - -436
+  - type: gear
+    location:
+      - 10100
+      - -636
+  - type: gear
+    location:
+      - 10100
+      - -736
+  - type: gear
+    location:
+      - 10100
+      - -836
+  - type: gear
+    location:
+      - 10100
+      - -936
+  - type: gear
+    location:
+      - 7800
+      - 714
+  - type: gear
+    location:
+      - 8000
+      - 714
+  - type: gear
+    location:
+      - 8200
+      - 714
+  - type: gear
+    location:
+      - 8400
+      - 714
+  - type: gear
+    location:
+      - 8600
+      - 714
+on off obstacles:
+  - type: short laser
+    location:
+      - 2600
+      - -1336
+  - type: short laser
+    location:
+      - 2500
+      - -1336
+  - type: short laser
+    location:
+      - 2700
+      - -1336
+  - type: short laser
+    location:
+      - 2500
+      - -1686
+  - type: short laser
+    location:
+      - 2600
+      - -1686
+  - type: short laser
+    location:
+      - 2700
+      - -1686
+  - type: short laser
+    location:
+      - 2600
+      - -2036
+  - type: short laser
+    location:
+      - 2500
+      - -2036
+  - type: short laser
+    location:
+      - 2700
+      - -2036
+  - type: short laser
+    location:
+      - 2600
+      - -2386
+  - type: short laser
+    location:
+      - 2500
+      - -2386
+  - type: short laser
+    location:
+      - 2700
+      - -2386
+  - type: short laser
+    location:
+      - 2600
+      - -2736
+  - type: short laser
+    location:
+      - 2700
+      - -2736
+  - type: short laser
+    location:
+      - 2500
+      - -2736
+  - type: spikes
+    location:
+      - 2500
+      - -3411
+  - type: spikes
+    location:
+      - 2400
+      - -3411
+  - type: spikes
+    location:
+      - 2300
+      - -3411
+  - type: spikes
+    location:
+      - 2200
+      - -3411
+  - type: spikes
+    location:
+      - 2100
+      - -3411
+  - type: spikes
+    location:
+      - 2000
+      - -3411
+  - type: spikes
+    location:
+      - 1900
+      - -3411
+  - type: spikes
+    location:
+      - 1800
+      - -3411
+  - type: spikes
+    location:
+      - 1700
+      - -3411
+  - type: spikes
+    location:
+      - 1600
+      - -3411
+  - type: spikes
+    location:
+      - 1500
+      - -3411
+  - type: spikes
+    location:
+      - 1450
+      - -3411
+  - type: spikes
+    location:
+      - 1450
+      - -3361
+  - type: spikes
+    location:
+      - 1450
+      - -3311
+  - type: spikes
+    location:
+      - 1450
+      - -3261
+  - type: spikes
+    location:
+      - 1450
+      - -3211
+  - type: spikes
+    location:
+      - 1450
+      - -3161
+bullet rotators:
+  - type: left
+    location:
+      - 9100
+      - 664
+  - type: left
+    location:
+      - 9100
+      - 564
+  - type: left
+    location:
+      - 9100
+      - 464
+  - type: left
+    location:
+      - 9100
+      - 364
+flip gravity:
+  - type: purple-blue
+    location:
+      - 3150
+      - -3786
+  - type: purple-blue
+    location:
+      - 2600
+      - -3436
+speed:
+  - type: left fast
+    location:
+      - 3500
+      - -3136
+  - type: left fast
+    location:
+      - 3600
+      - -3136
+  - type: left fast
+    location:
+      - 3700
+      - -3136
+  - type: left fast
+    location:
+      - 3800
+      - -3136
+slow:
+  - type: red
+    location:
+      - 7650
+      - 264
+    size:
+      - 1200
+      - 500
+disappearing:
+  - type: red back
+    location:
+      - 5500
+      - -3486
+jumpers:
+  - type: yellow
+    location:
+      - 1700
+      - 364
+  - type: yellow
+    location:
+      - 2000
+      - 164
+  - type: yellow
+    location:
+      - 2250
+      - -36
+  - type: yellow
+    location:
+      - 2450
+      - -286
+  - type: yellow
+    location:
+      - 2600
+      - -686
+  - type: yellow
+    location:
+      - 2600
+      - -1086
+  - type: yellow
+    location:
+      - 2600
+      - -1436
+  - type: yellow
+    location:
+      - 2600
+      - -1786
+  - type: yellow
+    location:
+      - 2600
+      - -2136
+  - type: yellow
+    location:
+      - 2600
+      - -2486
+  - type: yellow
+    location:
+      - 2600
+      - -2836
+  - type: yellow
+    location:
+      - 5300
+      - -3136
+buttons:
+  - type: red
+    location:
+      - 1550
+      - -3576
+launchers:
+  - type: pink
+    location:
+      - 3800
+      - -3486
+teleports:
+  - type: purple
+    location:
+      - 5950
+      - -3486
+    pair: 0
+  - type: purple
+    location:
+      - 250
+      - -686
+    pair: 0
+  - type: purple
+    location:
+      - 1350
+      - -586
+    pair: 1
+  - type: purple
+    location:
+      - 50
+      - 564
+    pair: 1
+  - type: purple
+    location:
+      - 9000
+      - 664
+    pair: 2
+  - type: purple
+    location:
+      - 10000
+      - -936
+    pair: 2
+low gravity:
+  - location:
+      - 3900
+      - -3836
+    size:
+      - 1500
+      - 800
+chase areas: []

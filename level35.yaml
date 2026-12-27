@@ -1,0 +1,1193 @@
+background: (0, 191, 255)
+player:
+  size:
+    - 80
+    - 80
+  speed: 10
+  jump speed: 30
+  gravity: 1.5
+  die sound: sound\die sound.mp3
+  location:
+    - 7100
+    - 564
+  images:
+    regular: graphics\character.png
+    right: graphics\right character.png
+    left: graphics\left character.png
+    jump: graphics\jump character.png
+    die: graphics\die character.png
+monster:
+  location:
+    - 1234
+    - 519
+  size:
+    - 80
+    - 80
+  gravity: 0.1
+  speed: 5
+  jump speed: 30
+  die sound: sound\die sound.mp3
+  images:
+    regular: graphics\monster.png
+    right: graphics\monster right.png
+    left: graphics\monster left.png
+    jump: graphics\monster jump.png
+    die: graphics\die monster.png
+  horns:
+    image: graphics\monster horns.png
+    size:
+      - 107
+      - 50
+    relative location:
+      - -13
+      - -35
+gun:
+  image: graphics\gun.png
+  location:
+    - 5401
+    - 563
+  size:
+    - 95
+    - 75
+  price: 114
+  strength: 10
+  bullet speed: 15
+  bullet image: graphics\bullet.png
+checkpoints:
+  green flag image: graphics\green flag.png
+  red flag image: graphics\red flag.png
+  sound: sound\ping.mp3
+  locations:
+    - - 8280
+      - 643
+coins:
+  image: graphics\coin.png
+  size:
+    - 50
+    - 50
+  sound: sound\cha-ching.mp3
+  locations:
+    - - 7425
+      - 689
+    - - 7525
+      - 689
+    - - 7625
+      - 589
+    - - 7525
+      - 589
+    - - 7625
+      - 489
+    - - 7525
+      - 489
+    - - 7436
+      - 493
+    - - 7500
+      - 651
+    - - 7503
+      - 619
+    - - 7500
+      - 622
+    - - 7452
+      - 683
+    - - 7567
+      - 592
+    - - 7580
+      - 590
+    - - 7543
+      - 651
+    - - 7500
+      - 688
+    - - 7495
+      - 670
+    - - 7484
+      - 651
+    - - 7471
+      - 598
+    - - 7500
+      - 533
+    - - 7532
+      - 480
+    - - 7538
+      - 501
+    - - 7612
+      - 549
+    - - 7602
+      - 533
+    - - 7519
+      - 555
+    - - 7425
+      - 576
+    - - 7436
+      - 592
+    - - 7425
+      - 616
+    - - 7436
+      - 707
+    - - 7591
+      - 704
+    - - 7602
+      - 688
+    - - 7607
+      - 680
+    - - 7671
+      - 608
+    - - 7668
+      - 584
+    - - 7666
+      - 576
+    - - 7650
+      - 576
+    - - 7639
+      - 587
+    - - 7591
+      - 651
+    - - 7618
+      - 640
+    - - 7676
+      - 576
+    - - 7682
+      - 557
+    - - 7674
+      - 566
+    - - 7679
+      - 608
+    - - 7703
+      - 672
+    - - 7781
+      - 627
+    - - 7722
+      - 533
+    - - 7767
+      - 576
+    - - 7789
+      - 592
+    - - 7789
+      - 595
+    - - 7778
+      - 616
+    - - 7751
+      - 616
+    - - 7735
+      - 622
+    - - 7920
+      - 691
+    - - 7906
+      - 651
+    - - 7821
+      - 659
+    - - 7754
+      - 718
+    - - 8179
+      - 680
+    - - 8082
+      - 584
+    - - 8061
+      - 568
+    - - 8098
+      - 512
+    - - 8061
+      - 533
+    - - 7973
+      - 552
+    - - 7944
+      - 579
+    - - 8080
+      - 680
+    - - 8088
+      - 672
+    - - 7960
+      - 608
+    - - 8075
+      - 739
+    - - 8075
+      - 689
+    - - 8025
+      - 689
+    - - 7975
+      - 739
+    - - 7975
+      - 689
+    - - 7975
+      - 639
+    - - 7925
+      - 639
+    - - 7825
+      - 639
+    - - 7875
+      - 689
+    - - 7724
+      - 528
+    - - 7761
+      - 514
+    - - 7777
+      - 524
+    - - 7843
+      - 565
+    - - 7947
+      - 472
+    - - 7854
+      - 550
+    - - 7785
+      - 680
+    - - 10789
+      - -959
+    - - 10528
+      - -729
+    - - 10628
+      - -959
+    - - 10435
+      - -617
+    - - 10265
+      - -372
+    - - 10103
+      - -304
+    - - 9712
+      - 31
+    - - 11059
+      - -745
+    - - 11121
+      - -639
+    - - 11189
+      - -456
+    - - 11261
+      - -282
+    - - 11248
+      - -192
+    - - 11279
+      - -77
+    - - 11320
+      - 50
+    - - 11375
+      - 208
+    - - 11422
+      - 348
+    - - 11776
+      - 360
+    - - 11915
+      - 258
+    - - 12039
+      - 177
+    - - 12164
+      - 143
+    - - 12297
+      - 279
+    - - 12334
+      - 394
+    - - 12465
+      - 494
+    - - 12617
+      - 590
+    - - 12756
+      - 559
+    - - 12837
+      - 531
+    - - 12843
+      - 438
+    - - 12713
+      - 466
+    - - 12914
+      - 326
+    - - 16456
+      - 436
+    - - 16355
+      - 441
+    - - 16200
+      - 436
+    - - 16825
+      - -111
+coins that slows the monster:
+  image: graphics\red coin.png
+  size:
+    - 81
+    - 81
+  sound: sound\cha-ching.mp3
+  speed down: 4
+  locations:
+    - - 5793
+      - 620
+boxes:
+  - type: single box
+    location:
+      - 7100
+      - 664
+  - type: single box
+    location:
+      - 5373
+      - 662
+  - type: single box
+    location:
+      - 8672
+      - 126
+  - type: single box
+    location:
+      - 8899
+      - 322
+  - type: single box
+    location:
+      - 9028
+      - 312
+  - type: happy signboard
+    location:
+      - 9030
+      - 203
+  - type: sad signboard
+    location:
+      - 10403
+      - 643
+  - type: sad signboard
+    location:
+      - 10528
+      - 627
+  - type: sad signboard
+    location:
+      - 10656
+      - 603
+  - type: sad signboard
+    location:
+      - 10692
+      - 496
+  - type: sad signboard
+    location:
+      - 10533
+      - 490
+  - type: sad signboard
+    location:
+      - 10510
+      - 494
+  - type: sad signboard
+    location:
+      - 10433
+      - 528
+  - type: sad signboard
+    location:
+      - 10399
+      - 623
+  - type: sad signboard
+    location:
+      - 10431
+      - 619
+  - type: sad signboard
+    location:
+      - 10470
+      - 583
+  - type: sad signboard
+    location:
+      - 10522
+      - 556
+  - type: sad signboard
+    location:
+      - 10565
+      - 548
+  - type: sad signboard
+    location:
+      - 10579
+      - 546
+  - type: sad signboard
+    location:
+      - 10640
+      - 534
+  - type: sad signboard
+    location:
+      - 10682
+      - 490
+  - type: sad signboard
+    location:
+      - 10719
+      - 419
+  - type: sad signboard
+    location:
+      - 10666
+      - 411
+  - type: sad signboard
+    location:
+      - 10636
+      - 411
+  - type: sad signboard
+    location:
+      - 10573
+      - 419
+  - type: sad signboard
+    location:
+      - 10510
+      - 421
+  - type: sad signboard
+    location:
+      - 10438
+      - 447
+  - type: sad signboard
+    location:
+      - 10357
+      - 500
+  - type: sad signboard
+    location:
+      - 10308
+      - 546
+  - type: sad signboard
+    location:
+      - 10280
+      - 645
+  - type: sad signboard
+    location:
+      - 10344
+      - 653
+  - type: sad signboard
+    location:
+      - 10423
+      - 666
+  - type: sad signboard
+    location:
+      - 10702
+      - 676
+  - type: sad signboard
+    location:
+      - 10755
+      - 633
+  - type: sad signboard
+    location:
+      - 10822
+      - 573
+  - type: sad signboard
+    location:
+      - 10874
+      - 457
+  - type: sad signboard
+    location:
+      - 10858
+      - 389
+  - type: sad signboard
+    location:
+      - 10832
+      - 324
+  - type: sad signboard
+    location:
+      - 10806
+      - 318
+  - type: sad signboard
+    location:
+      - 10735
+      - 324
+  - type: sad signboard
+    location:
+      - 10607
+      - 330
+  - type: sad signboard
+    location:
+      - 10419
+      - 294
+  - type: sad signboard
+    location:
+      - 10187
+      - 324
+  - type: sad signboard
+    location:
+      - 10098
+      - 429
+  - type: sad signboard
+    location:
+      - 10084
+      - 484
+  - type: sad signboard
+    location:
+      - 10136
+      - 536
+  - type: sad signboard
+    location:
+      - 10328
+      - 453
+  - type: sad signboard
+    location:
+      - 10300
+      - 417
+  - type: sad signboard
+    location:
+      - 10274
+      - 419
+  - type: sad signboard
+    location:
+      - 10209
+      - 470
+  - type: single box
+    location:
+      - 11586
+      - 466
+  - type: laser right
+    location:
+      - 11614
+      - 664
+  - type: laser right
+    location:
+      - 11683
+      - 692
+  - type: laser right
+    location:
+      - 11543
+      - 695
+  - type: laser right
+    location:
+      - 11562
+      - 649
+  - type: laser right
+    location:
+      - 11608
+      - 615
+  - type: laser right
+    location:
+      - 11586
+      - 615
+  - type: laser right
+    location:
+      - 11568
+      - 621
+  - type: laser right
+    location:
+      - 11558
+      - 627
+  - type: laser right
+    location:
+      - 11552
+      - 633
+  - type: single box
+    location:
+      - 15270
+      - -91
+  - type: single box
+    location:
+      - 15509
+      - -104
+  - type: single box
+    location:
+      - 15760
+      - -129
+  - type: single box
+    location:
+      - 16028
+      - -112
+  - type: single box
+    location:
+      - 16238
+      - -95
+  - type: right signboard
+    location:
+      - 16271
+      - -255
+  - type: sad signboard
+    location:
+      - 17478
+      - 386
+  - type: sad signboard
+    location:
+      - 17532
+      - 152
+  - type: sad signboard
+    location:
+      - 17628
+      - -297
+  - type: sad signboard
+    location:
+      - 17628
+      - -301
+  - type: sad signboard
+    location:
+      - 17607
+      - -330
+  - type: sad signboard
+    location:
+      - 17528
+      - -183
+  - type: sad signboard
+    location:
+      - 17528
+      - -179
+  - type: sad signboard
+    location:
+      - 17528
+      - -3
+  - type: sad signboard
+    location:
+      - 17494
+      - 265
+  - type: sad signboard
+    location:
+      - 17344
+      - 395
+  - type: sad signboard
+    location:
+      - 17335
+      - 365
+  - type: sad signboard
+    location:
+      - 17432
+      - 9
+  - type: sad signboard
+    location:
+      - 17511
+      - -305
+  - type: sad signboard
+    location:
+      - 17440
+      - -468
+  - type: sad signboard
+    location:
+      - 17427
+      - -468
+  - type: sad signboard
+    location:
+      - 17411
+      - -456
+  - type: sad signboard
+    location:
+      - 17318
+      - 55
+  - type: sad signboard
+    location:
+      - 17415
+      - -58
+  - type: sad signboard
+    location:
+      - 17310
+      - -305
+  - type: sad signboard
+    location:
+      - 17344
+      - -498
+  - type: sad signboard
+    location:
+      - 17561
+      - -510
+  - type: sad signboard
+    location:
+      - 17595
+      - -426
+  - type: sad signboard
+    location:
+      - 17402
+      - -510
+  - type: sad signboard
+    location:
+      - 17490
+      - -519
+  - type: sad signboard
+    location:
+      - 17377
+      - -246
+  - type: sad signboard
+    location:
+      - 17297
+      - -167
+  - type: sad signboard
+    location:
+      - 17331
+      - -116
+  - type: sad signboard
+    location:
+      - 17503
+      - 277
+  - type: single box
+    location:
+      - 17708
+      - 629
+  - type: single box
+    location:
+      - 17695
+      - 566
+  - type: single box
+    location:
+      - 17750
+      - 487
+  - type: single box
+    location:
+      - 17733
+      - 487
+  - type: single box
+    location:
+      - 17737
+      - 462
+  - type: single box
+    location:
+      - 17737
+      - 390
+  - type: single box
+    location:
+      - 17729
+      - 374
+  - type: single box
+    location:
+      - 17729
+      - 344
+  - type: single box
+    location:
+      - 17754
+      - 269
+  - type: single box
+    location:
+      - 17746
+      - 256
+  - type: single box
+    location:
+      - 17716
+      - 202
+  - type: single box
+    location:
+      - 17679
+      - 72
+  - type: single box
+    location:
+      - 17683
+      - 43
+  - type: single box
+    location:
+      - 17695
+      - 51
+  - type: single box
+    location:
+      - 17695
+      - 55
+  - type: single box
+    location:
+      - 17704
+      - 72
+  - type: single box
+    location:
+      - 17704
+      - 64
+  - type: single box
+    location:
+      - 17708
+      - 60
+  - type: single box
+    location:
+      - 17708
+      - 85
+  - type: single box
+    location:
+      - 17716
+      - 118
+  - type: single box
+    location:
+      - 17746
+      - 55
+  - type: single box
+    location:
+      - 17700
+      - 39
+  - type: single box
+    location:
+      - 17712
+      - 9
+  - type: single box
+    location:
+      - 17800
+      - -83
+  - type: single box
+    location:
+      - 17779
+      - -133
+  - type: single box
+    location:
+      - 17859
+      - -263
+  - type: single box
+    location:
+      - 17850
+      - -368
+  - type: single box
+    location:
+      - 17842
+      - -364
+  - type: single box
+    location:
+      - 17813
+      - -95
+  - type: single box
+    location:
+      - 17846
+      - -158
+  - type: single box
+    location:
+      - 17783
+      - -364
+  - type: single box
+    location:
+      - 17779
+      - -368
+  - type: single box
+    location:
+      - 17708
+      - -196
+  - type: single box
+    location:
+      - 17813
+      - -326
+  - type: single box
+    location:
+      - 17821
+      - -447
+  - type: single box
+    location:
+      - 17809
+      - -502
+  - type: laser left
+    location:
+      - 11400
+      - 664
+  - type: laser right
+    location:
+      - 11700
+      - 664
+  - type: laser left
+    location:
+      - 11500
+      - 664
+  - type: laser left
+    location:
+      - 11700
+      - 664
+obstacles:
+  - type: gear
+    location:
+      - 10628
+      - 490
+  - type: gear
+    location:
+      - 10668
+      - 494
+  - type: gear
+    location:
+      - 10731
+      - 465
+  - type: gear
+    location:
+      - 10684
+      - 395
+  - type: gear
+    location:
+      - 10537
+      - 421
+  - type: gear
+    location:
+      - 10266
+      - 518
+  - type: gear
+    location:
+      - 10318
+      - 524
+  - type: gear
+    location:
+      - 10524
+      - 589
+  - type: gear
+    location:
+      - 10551
+      - 575
+  - type: gear
+    location:
+      - 10478
+      - 376
+  - type: gear
+    location:
+      - 10468
+      - 401
+  - type: gear
+    location:
+      - 10405
+      - 546
+  - type: gear
+    location:
+      - 10403
+      - 554
+  - type: gear
+    location:
+      - 10340
+      - 589
+  - type: gear
+    location:
+      - 10241
+      - 563
+  - type: gear
+    location:
+      - 10241
+      - 403
+  - type: gear
+    location:
+      - 10290
+      - 336
+  - type: gear
+    location:
+      - 10330
+      - 360
+  - type: gear
+    location:
+      - 10355
+      - 387
+  - type: gear
+    location:
+      - 10318
+      - 419
+  - type: gear
+    location:
+      - 10294
+      - 413
+  - type: gear
+    location:
+      - 10199
+      - 429
+on off obstacles:
+  - type: short laser
+    location:
+      - 15605
+      - 655
+  - type: short laser
+    location:
+      - 15344
+      - 667
+  - type: short laser
+    location:
+      - 15313
+      - 667
+  - type: short laser
+    location:
+      - 15242
+      - 667
+  - type: short laser
+    location:
+      - 15220
+      - 667
+  - type: short laser
+    location:
+      - 15267
+      - 655
+  - type: short laser
+    location:
+      - 15353
+      - 618
+  - type: short laser
+    location:
+      - 15459
+      - 630
+  - type: short laser
+    location:
+      - 15462
+      - 652
+  - type: short laser
+    location:
+      - 15360
+      - 642
+  - type: short laser
+    location:
+      - 15279
+      - 658
+  - type: short laser
+    location:
+      - 15155
+      - 670
+  - type: short laser
+    location:
+      - 14931
+      - 608
+  - type: short laser
+    location:
+      - 14857
+      - 661
+  - type: short laser
+    location:
+      - 15028
+      - 593
+  - type: short laser
+    location:
+      - 14786
+      - 599
+  - type: short laser
+    location:
+      - 14500
+      - 506
+  - type: short laser
+    location:
+      - 14342
+      - 559
+  - type: short laser
+    location:
+      - 14494
+      - 590
+  - type: short laser
+    location:
+      - 14568
+      - 611
+  - type: short laser
+    location:
+      - 14658
+      - 577
+  - type: short laser
+    location:
+      - 14584
+      - 583
+  - type: short laser
+    location:
+      - 14342
+      - 583
+  - type: short laser
+    location:
+      - 14087
+      - 478
+  - type: short laser
+    location:
+      - 13982
+      - 534
+  - type: short laser
+    location:
+      - 14202
+      - 456
+  - type: short laser
+    location:
+      - 14072
+      - 462
+  - type: short laser
+    location:
+      - 13557
+      - 568
+  - type: short laser
+    location:
+      - 13417
+      - 583
+  - type: short laser
+    location:
+      - 13731
+      - 503
+  - type: short laser
+    location:
+      - 13904
+      - 556
+  - type: short laser
+    location:
+      - 14410
+      - 627
+  - type: short laser
+    location:
+      - 14298
+      - 624
+  - type: short laser
+    location:
+      - 14078
+      - 658
+  - type: short laser
+    location:
+      - 13727
+      - 512
+  - type: short laser
+    location:
+      - 13157
+      - 425
+  - type: short laser
+    location:
+      - 13147
+      - 441
+  - type: short laser
+    location:
+      - 13281
+      - 453
+  - type: short laser
+    location:
+      - 13513
+      - 593
+  - type: short laser
+    location:
+      - 13417
+      - 580
+  - type: short laser
+    location:
+      - 13274
+      - 565
+  - type: short laser
+    location:
+      - 13138
+      - 540
+  - type: short laser
+    location:
+      - 13036
+      - 509
+  - type: short laser
+    location:
+      - 13281
+      - 494
+  - type: short laser
+    location:
+      - 13554
+      - 419
+  - type: short laser
+    location:
+      - 13613
+      - 435
+bullet rotators: []
+flip gravity: []
+speed: []
+slow: []
+disappearing: []
+jumpers:
+  - type: yellow
+    location:
+      - 9768
+      - 235
+  - type: yellow
+    location:
+      - 10136
+      - -32
+  - type: yellow
+    location:
+      - 10312
+      - -182
+  - type: yellow
+    location:
+      - 10420
+      - -375
+  - type: yellow
+    location:
+      - 10578
+      - -534
+  - type: yellow
+    location:
+      - 10736
+      - -847
+  - type: yellow
+    location:
+      - 13181
+      - 19
+  - type: yellow
+    location:
+      - 13737
+      - -214
+  - type: yellow
+    location:
+      - 14032
+      - -375
+  - type: yellow
+    location:
+      - 14236
+      - -198
+  - type: yellow
+    location:
+      - 14907
+      - 341
+  - type: yellow
+    location:
+      - 12000
+      - 464
+  - type: yellow
+    location:
+      - 14900
+      - -36
+  - type: yellow
+    location:
+      - 14700
+      - 164
+buttons: []
+launchers:
+  - type: pink
+    location:
+      - 8359
+      - 639
+  - type: pink
+    location:
+      - 9615
+      - 633
+teleports: []
+low gravity: []
+chase areas: []

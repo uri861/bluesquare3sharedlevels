@@ -1,0 +1,2905 @@
+background: (237, 251, 255)
+player:
+  size:
+    - 80
+    - 80
+  speed: 10
+  jump speed: 30
+  gravity: 1.5
+  die sound: sound\die sound.mp3
+  location:
+    - -300
+    - 684
+  images:
+    regular: graphics\character.png
+    right: graphics\right character.png
+    left: graphics\left character.png
+    jump: graphics\jump character.png
+    die: graphics\die character.png
+monster:
+  location:
+    - -500
+    - 184
+  size:
+    - 80
+    - 80
+  gravity: 0.1
+  speed: 5
+  jump speed: 30
+  die sound: sound\die sound.mp3
+  images:
+    regular: graphics\monster.png
+    right: graphics\monster right.png
+    left: graphics\monster left.png
+    jump: graphics\monster jump.png
+    die: graphics\die monster.png
+  horns:
+    image: graphics\monster horns.png
+    size:
+      - 107
+      - 50
+    relative location:
+      - -13
+      - -35
+gun:
+  image: graphics\gun.png
+  location:
+    - 1003
+    - -4311
+  size:
+    - 95
+    - 75
+  price: 1
+  strength: 10
+  bullet speed: 15
+  bullet image: graphics\bullet.png
+checkpoints:
+  green flag image: graphics\green flag.png
+  red flag image: graphics\red flag.png
+  sound: sound\ping.mp3
+  locations:
+    - - 5600
+      - -2236
+coins:
+  image: graphics\coin.png
+  size:
+    - 50
+    - 50
+  sound: sound\cha-ching.mp3
+  locations:
+    - - 5525
+      - 689
+coins that slows the monster:
+  image: graphics\red coin.png
+  size:
+    - 81
+    - 81
+  sound: sound\cha-ching.mp3
+  speed down: 4
+  locations: []
+boxes:
+  - type: single box
+    location:
+      - 600
+      - 664
+  - type: single box
+    location:
+      - 700
+      - 364
+  - type: single box
+    location:
+      - 800
+      - 64
+  - type: single box
+    location:
+      - 900
+      - -236
+  - type: single box
+    location:
+      - -600
+      - 164
+  - type: single box
+    location:
+      - -400
+      - 164
+  - type: single box
+    location:
+      - -500
+      - 64
+  - type: single box
+    location:
+      - -500
+      - 264
+  - type: single box
+    location:
+      - 1000
+      - -436
+  - type: single box
+    location:
+      - 1100
+      - -336
+  - type: single box
+    location:
+      - 1000
+      - -236
+  - type: single box
+    location:
+      - 5300
+      - -1636
+  - type: single box
+    location:
+      - 5300
+      - -1536
+  - type: single box
+    location:
+      - 5300
+      - -1436
+  - type: single box
+    location:
+      - 5300
+      - -1336
+  - type: single box
+    location:
+      - 5300
+      - -1236
+  - type: single box
+    location:
+      - 5700
+      - -1236
+  - type: single box
+    location:
+      - 5700
+      - -1336
+  - type: single box
+    location:
+      - 5700
+      - -1436
+  - type: single box
+    location:
+      - 5700
+      - -1536
+  - type: single box
+    location:
+      - 5700
+      - -1636
+  - type: single box
+    location:
+      - 5700
+      - -1736
+  - type: single box
+    location:
+      - 5700
+      - -2236
+  - type: single box
+    location:
+      - 5700
+      - -2136
+  - type: single box
+    location:
+      - 5700
+      - -2036
+  - type: single box
+    location:
+      - 5700
+      - -1936
+  - type: single box
+    location:
+      - 5700
+      - -1836
+  - type: single box
+    location:
+      - 5300
+      - -1736
+  - type: single box
+    location:
+      - 5300
+      - -1836
+  - type: single box
+    location:
+      - 5300
+      - -1936
+  - type: single box
+    location:
+      - 5300
+      - -2036
+  - type: single box
+    location:
+      - 5300
+      - -2236
+  - type: single box
+    location:
+      - 5300
+      - -2136
+  - type: single box
+    location:
+      - 5700
+      - -2336
+  - type: single box
+    location:
+      - 5700
+      - -2436
+  - type: single box
+    location:
+      - 5300
+      - -2336
+  - type: single box
+    location:
+      - 5300
+      - -2436
+  - type: single box
+    location:
+      - 5600
+      - -2136
+  - type: single box
+    location:
+      - 1200
+      - -336
+  - type: single box
+    location:
+      - 1100
+      - -436
+  - type: single box
+    location:
+      - 1200
+      - -436
+  - type: single box
+    location:
+      - 1200
+      - -636
+  - type: single box
+    location:
+      - 1100
+      - -536
+  - type: single box
+    location:
+      - 1200
+      - -536
+  - type: single box
+    location:
+      - 1100
+      - -636
+  - type: single box
+    location:
+      - 1100
+      - -736
+  - type: single box
+    location:
+      - 1200
+      - -736
+  - type: single box
+    location:
+      - 1000
+      - -536
+  - type: single box
+    location:
+      - 1100
+      - -836
+  - type: single box
+    location:
+      - 1200
+      - -836
+  - type: single box
+    location:
+      - 1300
+      - -836
+  - type: single box
+    location:
+      - 1300
+      - -736
+  - type: single box
+    location:
+      - 1300
+      - -636
+  - type: single box
+    location:
+      - 1300
+      - -536
+  - type: single box
+    location:
+      - 1300
+      - -436
+  - type: single box
+    location:
+      - 1300
+      - -336
+  - type: single box
+    location:
+      - 1400
+      - -836
+  - type: single box
+    location:
+      - 1400
+      - -736
+  - type: single box
+    location:
+      - 1400
+      - -536
+  - type: single box
+    location:
+      - 1400
+      - -636
+  - type: single box
+    location:
+      - 1400
+      - -436
+  - type: single box
+    location:
+      - 1400
+      - -336
+  - type: single box
+    location:
+      - 1200
+      - -936
+  - type: single box
+    location:
+      - 1200
+      - -1036
+  - type: single box
+    location:
+      - 1200
+      - -1136
+  - type: single box
+    location:
+      - 1300
+      - -936
+  - type: single box
+    location:
+      - 1400
+      - -936
+  - type: single box
+    location:
+      - 1300
+      - -1036
+  - type: single box
+    location:
+      - 1400
+      - -1036
+  - type: single box
+    location:
+      - 1300
+      - -1136
+  - type: single box
+    location:
+      - 1400
+      - -1136
+  - type: single box
+    location:
+      - 1300
+      - -1236
+  - type: single box
+    location:
+      - 1300
+      - -1336
+  - type: single box
+    location:
+      - 1300
+      - -1436
+  - type: single box
+    location:
+      - 1400
+      - -1436
+  - type: single box
+    location:
+      - 1400
+      - -1336
+  - type: single box
+    location:
+      - 1400
+      - -1236
+  - type: single box
+    location:
+      - 1400
+      - -1636
+  - type: single box
+    location:
+      - 1400
+      - -1736
+  - type: single box
+    location:
+      - 1400
+      - -1836
+  - type: single box
+    location:
+      - 1400
+      - -1936
+  - type: single box
+    location:
+      - 1400
+      - -2136
+  - type: single box
+    location:
+      - 1400
+      - -2036
+  - type: single box
+    location:
+      - 1500
+      - -2136
+  - type: single box
+    location:
+      - 1600
+      - -2136
+  - type: single box
+    location:
+      - 1600
+      - -2036
+  - type: single box
+    location:
+      - 1600
+      - -1936
+  - type: single box
+    location:
+      - 1600
+      - -1836
+  - type: single box
+    location:
+      - 1600
+      - -1736
+  - type: single box
+    location:
+      - 1600
+      - -1636
+  - type: single box
+    location:
+      - 1600
+      - -1536
+  - type: single box
+    location:
+      - 1600
+      - -1436
+  - type: single box
+    location:
+      - 1500
+      - -1436
+  - type: single box
+    location:
+      - 1500
+      - -2036
+  - type: single box
+    location:
+      - 1500
+      - -1936
+  - type: single box
+    location:
+      - 1500
+      - -1836
+  - type: single box
+    location:
+      - 1500
+      - -1736
+  - type: single box
+    location:
+      - 1500
+      - -1636
+  - type: single box
+    location:
+      - 1500
+      - -1536
+  - type: single box
+    location:
+      - 2400
+      - 664
+  - type: single box
+    location:
+      - 2400
+      - 464
+  - type: single box
+    location:
+      - 2700
+      - 664
+  - type: single box
+    location:
+      - 2700
+      - 564
+  - type: single box
+    location:
+      - 2700
+      - 364
+  - type: single box
+    location:
+      - 2800
+      - 564
+  - type: single box
+    location:
+      - 3000
+      - 264
+  - type: single box
+    location:
+      - 2400
+      - 364
+  - type: single box
+    location:
+      - 2400
+      - 264
+  - type: single box
+    location:
+      - 2400
+      - 164
+  - type: single box
+    location:
+      - 2500
+      - 164
+  - type: single box
+    location:
+      - 2600
+      - 164
+  - type: single box
+    location:
+      - 2700
+      - 164
+  - type: single box
+    location:
+      - 2700
+      - 264
+  - type: single box
+    location:
+      - 2700
+      - 64
+  - type: single box
+    location:
+      - 2800
+      - 64
+  - type: single box
+    location:
+      - 2900
+      - 64
+  - type: single box
+    location:
+      - 3000
+      - 64
+  - type: single box
+    location:
+      - 3100
+      - 64
+  - type: single box
+    location:
+      - 3200
+      - 64
+  - type: single box
+    location:
+      - 3000
+      - 364
+  - type: single box
+    location:
+      - 3000
+      - 464
+  - type: single box
+    location:
+      - 3000
+      - 564
+  - type: single box
+    location:
+      - 3000
+      - 664
+  - type: single box
+    location:
+      - 2900
+      - 564
+  - type: single box
+    location:
+      - 2900
+      - 664
+  - type: single box
+    location:
+      - 2800
+      - 664
+  - type: single box
+    location:
+      - 3100
+      - 664
+  - type: single box
+    location:
+      - 3200
+      - 664
+  - type: single box
+    location:
+      - 3300
+      - 664
+  - type: single box
+    location:
+      - 3400
+      - 664
+  - type: single box
+    location:
+      - 3300
+      - 264
+  - type: single box
+    location:
+      - 3400
+      - 264
+  - type: single box
+    location:
+      - 3600
+      - 264
+  - type: single box
+    location:
+      - 3500
+      - 264
+  - type: single box
+    location:
+      - 3700
+      - 264
+  - type: single box
+    location:
+      - 3800
+      - 264
+  - type: single box
+    location:
+      - 3900
+      - 264
+  - type: single box
+    location:
+      - 4000
+      - 264
+  - type: single box
+    location:
+      - 4100
+      - 264
+  - type: single box
+    location:
+      - 4200
+      - 264
+  - type: single box
+    location:
+      - 4300
+      - 264
+  - type: single box
+    location:
+      - 4400
+      - 264
+  - type: single box
+    location:
+      - 4600
+      - 264
+  - type: single box
+    location:
+      - 4500
+      - 264
+  - type: single box
+    location:
+      - 4700
+      - 264
+  - type: single box
+    location:
+      - 4800
+      - 264
+  - type: single box
+    location:
+      - 4900
+      - 264
+  - type: single box
+    location:
+      - 5000
+      - 264
+  - type: single box
+    location:
+      - 5100
+      - 264
+  - type: single box
+    location:
+      - 3700
+      - 364
+  - type: single box
+    location:
+      - 3700
+      - 464
+  - type: single box
+    location:
+      - 3700
+      - 564
+  - type: single box
+    location:
+      - 4100
+      - 364
+  - type: single box
+    location:
+      - 4100
+      - 464
+  - type: single box
+    location:
+      - 4100
+      - 564
+  - type: single box
+    location:
+      - 4500
+      - 364
+  - type: single box
+    location:
+      - 4500
+      - 464
+  - type: single box
+    location:
+      - 4500
+      - 564
+  - type: single box
+    location:
+      - 4900
+      - 364
+  - type: single box
+    location:
+      - 4900
+      - 464
+  - type: single box
+    location:
+      - 4900
+      - 564
+  - type: single box
+    location:
+      - 5100
+      - 364
+  - type: single box
+    location:
+      - 5100
+      - 464
+  - type: single box
+    location:
+      - 5100
+      - 564
+  - type: single box
+    location:
+      - 5200
+      - 564
+  - type: single box
+    location:
+      - 5300
+      - 564
+  - type: single box
+    location:
+      - 5500
+      - 564
+  - type: single box
+    location:
+      - 5400
+      - 564
+  - type: single box
+    location:
+      - 5600
+      - 564
+  - type: single box
+    location:
+      - 5600
+      - 664
+  - type: single box
+    location:
+      - 1100
+      - -1636
+  - type: single box
+    location:
+      - 900
+      - -1636
+  - type: single box
+    location:
+      - 1000
+      - -1636
+  - type: single box
+    location:
+      - 800
+      - -1636
+  - type: single box
+    location:
+      - 700
+      - -1636
+  - type: single box
+    location:
+      - 700
+      - -1736
+  - type: single box
+    location:
+      - 700
+      - -1836
+  - type: single box
+    location:
+      - 700
+      - -2036
+  - type: single box
+    location:
+      - 700
+      - -1936
+  - type: single box
+    location:
+      - 700
+      - -2136
+  - type: single box
+    location:
+      - 1000
+      - -1836
+  - type: single box
+    location:
+      - 1000
+      - -1936
+  - type: single box
+    location:
+      - 1000
+      - -2036
+  - type: single box
+    location:
+      - 1000
+      - -2136
+  - type: single box
+    location:
+      - 900
+      - -1836
+  - type: single box
+    location:
+      - 800
+      - -2136
+  - type: single box
+    location:
+      - 1000
+      - -2236
+  - type: single box
+    location:
+      - 1000
+      - -2336
+  - type: single box
+    location:
+      - 1000
+      - -2436
+  - type: single box
+    location:
+      - 1000
+      - -2636
+  - type: single box
+    location:
+      - 1000
+      - -2536
+  - type: single box
+    location:
+      - 1000
+      - -2936
+  - type: single box
+    location:
+      - 1000
+      - -2836
+  - type: single box
+    location:
+      - 1000
+      - -2736
+  - type: single box
+    location:
+      - 700
+      - -2936
+  - type: single box
+    location:
+      - 700
+      - -2836
+  - type: single box
+    location:
+      - 700
+      - -2736
+  - type: single box
+    location:
+      - 700
+      - -2636
+  - type: single box
+    location:
+      - 700
+      - -2536
+  - type: single box
+    location:
+      - 700
+      - -2436
+  - type: single box
+    location:
+      - 700
+      - -2336
+  - type: single box
+    location:
+      - 700
+      - -2236
+  - type: single box
+    location:
+      - 700
+      - -3036
+  - type: single box
+    location:
+      - 700
+      - -3436
+  - type: single box
+    location:
+      - 700
+      - -3336
+  - type: single box
+    location:
+      - 700
+      - -3236
+  - type: single box
+    location:
+      - 700
+      - -3136
+  - type: single box
+    location:
+      - 1000
+      - -3536
+  - type: single box
+    location:
+      - 1000
+      - -3436
+  - type: single box
+    location:
+      - 1000
+      - -3336
+  - type: single box
+    location:
+      - 1000
+      - -3236
+  - type: single box
+    location:
+      - 1000
+      - -3136
+  - type: single box
+    location:
+      - 1000
+      - -3036
+  - type: single box
+    location:
+      - 700
+      - -4136
+  - type: single box
+    location:
+      - 700
+      - -4036
+  - type: single box
+    location:
+      - 700
+      - -3836
+  - type: single box
+    location:
+      - 700
+      - -3636
+  - type: single box
+    location:
+      - 700
+      - -3936
+  - type: single box
+    location:
+      - 700
+      - -3736
+  - type: single box
+    location:
+      - 700
+      - -3536
+  - type: single box
+    location:
+      - 1000
+      - -4136
+  - type: single box
+    location:
+      - 1000
+      - -4036
+  - type: single box
+    location:
+      - 1000
+      - -3936
+  - type: single box
+    location:
+      - 1000
+      - -3836
+  - type: single box
+    location:
+      - 1000
+      - -3736
+  - type: single box
+    location:
+      - 1000
+      - -3636
+  - type: single box
+    location:
+      - 900
+      - -2436
+  - type: single box
+    location:
+      - 800
+      - -2736
+  - type: single box
+    location:
+      - 900
+      - -3036
+  - type: single box
+    location:
+      - 800
+      - -3336
+  - type: single box
+    location:
+      - 900
+      - -3636
+  - type: single box
+    location:
+      - 800
+      - -3936
+  - type: single box
+    location:
+      - 900
+      - -4236
+  - type: single box
+    location:
+      - 1000
+      - -4236
+  - type: single box
+    location:
+      - 700
+      - -4236
+  - type: single box
+    location:
+      - 1100
+      - -4236
+  - type: single box
+    location:
+      - 1200
+      - -4236
+  - type: single box
+    location:
+      - 1200
+      - -4336
+  - type: single box
+    location:
+      - 1200
+      - -4436
+  - type: single box
+    location:
+      - 1200
+      - -4536
+  - type: single box
+    location:
+      - 1200
+      - -4636
+  - type: single box
+    location:
+      - 1100
+      - -4636
+  - type: single box
+    location:
+      - 1000
+      - -4636
+  - type: single box
+    location:
+      - 900
+      - -4636
+  - type: single box
+    location:
+      - 700
+      - -4636
+  - type: single box
+    location:
+      - 800
+      - -4636
+  - type: single box
+    location:
+      - 600
+      - -4636
+  - type: single box
+    location:
+      - 600
+      - -4536
+  - type: single box
+    location:
+      - 600
+      - -4436
+  - type: single box
+    location:
+      - 600
+      - -4336
+  - type: single box
+    location:
+      - 600
+      - -4236
+  - type: single box
+    location:
+      - 3300
+      - 64
+  - type: single box
+    location:
+      - 3300
+      - 164
+  - type: single box
+    location:
+      - 3300
+      - 364
+  - type: single box
+    location:
+      - 3200
+      - 364
+  - type: single box
+    location:
+      - 1500
+      - -4436
+  - type: single box
+    location:
+      - 1500
+      - -4536
+  - type: single box
+    location:
+      - 1500
+      - -4636
+  - type: single box
+    location:
+      - 1500
+      - -4736
+  - type: single box
+    location:
+      - 1500
+      - -4836
+  - type: single box
+    location:
+      - 1500
+      - -4936
+  - type: single box
+    location:
+      - 1500
+      - -5036
+  - type: single box
+    location:
+      - 1500
+      - -5136
+  - type: single box
+    location:
+      - 1500
+      - -5236
+  - type: single box
+    location:
+      - 1500
+      - -5336
+  - type: single box
+    location:
+      - 1500
+      - -5436
+  - type: single box
+    location:
+      - 1500
+      - -5536
+  - type: single box
+    location:
+      - 1500
+      - -5636
+  - type: single box
+    location:
+      - 1500
+      - -5736
+  - type: single box
+    location:
+      - 1500
+      - -5936
+  - type: single box
+    location:
+      - 1500
+      - -6036
+  - type: single box
+    location:
+      - 1500
+      - -5836
+  - type: single box
+    location:
+      - 1500
+      - -6136
+  - type: single box
+    location:
+      - 1500
+      - -6236
+  - type: single box
+    location:
+      - 1500
+      - -6336
+  - type: single box
+    location:
+      - 1500
+      - -6436
+  - type: single box
+    location:
+      - 1500
+      - -6536
+  - type: single box
+    location:
+      - 1500
+      - -6636
+  - type: single box
+    location:
+      - 1500
+      - -6736
+  - type: single box
+    location:
+      - 1500
+      - -6836
+  - type: single box
+    location:
+      - 1500
+      - -6936
+  - type: single box
+    location:
+      - 1500
+      - -7036
+  - type: single box
+    location:
+      - 1500
+      - -7136
+  - type: single box
+    location:
+      - 1500
+      - -7236
+  - type: single box
+    location:
+      - 1500
+      - -7436
+  - type: single box
+    location:
+      - 1500
+      - -7336
+  - type: single box
+    location:
+      - 1500
+      - -7536
+  - type: single box
+    location:
+      - 1500
+      - -7636
+  - type: single box
+    location:
+      - 1500
+      - -7736
+  - type: single box
+    location:
+      - 1500
+      - -7836
+  - type: single box
+    location:
+      - 1500
+      - -7936
+  - type: single box
+    location:
+      - 1500
+      - -8036
+  - type: single box
+    location:
+      - 1500
+      - -8136
+  - type: single box
+    location:
+      - 1500
+      - -8236
+  - type: single box
+    location:
+      - 1500
+      - -8336
+  - type: single box
+    location:
+      - 1500
+      - -8436
+  - type: single box
+    location:
+      - 1500
+      - -8536
+  - type: single box
+    location:
+      - 1500
+      - -8636
+  - type: single box
+    location:
+      - 1500
+      - -8736
+  - type: single box
+    location:
+      - 1500
+      - -8836
+  - type: single box
+    location:
+      - 1500
+      - -8936
+  - type: single box
+    location:
+      - 1500
+      - -9036
+  - type: single box
+    location:
+      - 1500
+      - -9136
+  - type: single box
+    location:
+      - 1500
+      - -9236
+  - type: single box
+    location:
+      - 1500
+      - -9336
+  - type: single box
+    location:
+      - 1500
+      - -9436
+  - type: single box
+    location:
+      - 1500
+      - -9536
+  - type: single box
+    location:
+      - 1500
+      - -9736
+  - type: single box
+    location:
+      - 1500
+      - -9836
+  - type: single box
+    location:
+      - 1500
+      - -9636
+  - type: single box
+    location:
+      - 1500
+      - -10036
+  - type: single box
+    location:
+      - 1500
+      - -10136
+  - type: single box
+    location:
+      - 1500
+      - -9936
+  - type: single box
+    location:
+      - 1500
+      - -10236
+  - type: single box
+    location:
+      - 1500
+      - -10436
+  - type: single box
+    location:
+      - 1500
+      - -10336
+  - type: single box
+    location:
+      - 1500
+      - -10936
+  - type: single box
+    location:
+      - 1500
+      - -10836
+  - type: single box
+    location:
+      - 1500
+      - -10636
+  - type: single box
+    location:
+      - 1500
+      - -10736
+  - type: single box
+    location:
+      - 1400
+      - -11036
+  - type: single box
+    location:
+      - 1500
+      - -10536
+  - type: single box
+    location:
+      - 1300
+      - -11036
+  - type: single box
+    location:
+      - 1200
+      - -11036
+  - type: single box
+    location:
+      - 1100
+      - -11036
+  - type: single box
+    location:
+      - 1000
+      - -11036
+  - type: single box
+    location:
+      - 800
+      - -11036
+  - type: single box
+    location:
+      - 900
+      - -11036
+  - type: single box
+    location:
+      - 700
+      - -11036
+  - type: single box
+    location:
+      - 600
+      - -11036
+  - type: single box
+    location:
+      - 500
+      - -11036
+  - type: single box
+    location:
+      - 400
+      - -11036
+  - type: single box
+    location:
+      - 300
+      - -11036
+  - type: single box
+    location:
+      - 200
+      - -11036
+  - type: single box
+    location:
+      - 100
+      - -11036
+  - type: single box
+    location:
+      - 0
+      - -11036
+  - type: single box
+    location:
+      - -100
+      - -11036
+  - type: single box
+    location:
+      - -200
+      - -11036
+  - type: single box
+    location:
+      - -400
+      - -11036
+  - type: single box
+    location:
+      - -500
+      - -11036
+  - type: single box
+    location:
+      - -300
+      - -11036
+  - type: single box
+    location:
+      - -600
+      - -11036
+  - type: single box
+    location:
+      - -700
+      - -11036
+  - type: single box
+    location:
+      - -800
+      - -11036
+  - type: single box
+    location:
+      - -900
+      - -11036
+  - type: single box
+    location:
+      - -1100
+      - -11036
+  - type: single box
+    location:
+      - -1200
+      - -11036
+  - type: single box
+    location:
+      - -1000
+      - -11036
+  - type: single box
+    location:
+      - -1300
+      - -11036
+  - type: single box
+    location:
+      - -1500
+      - -11036
+  - type: single box
+    location:
+      - -1400
+      - -11036
+  - type: single box
+    location:
+      - -1600
+      - -11036
+  - type: single box
+    location:
+      - -1800
+      - -11036
+  - type: single box
+    location:
+      - -1700
+      - -11036
+  - type: single box
+    location:
+      - -2000
+      - -11036
+  - type: single box
+    location:
+      - -2100
+      - -11036
+  - type: single box
+    location:
+      - -1900
+      - -11036
+  - type: single box
+    location:
+      - -2200
+      - -11036
+  - type: single box
+    location:
+      - -2300
+      - -11036
+  - type: single box
+    location:
+      - -2400
+      - -11036
+  - type: single box
+    location:
+      - -2500
+      - -11036
+  - type: single box
+    location:
+      - -2600
+      - -11036
+  - type: single box
+    location:
+      - -2700
+      - -11036
+  - type: single box
+    location:
+      - -2800
+      - -11036
+  - type: single box
+    location:
+      - -3000
+      - -11036
+  - type: single box
+    location:
+      - -3100
+      - -11036
+  - type: single box
+    location:
+      - -2900
+      - -11036
+  - type: single box
+    location:
+      - -3200
+      - -11036
+  - type: single box
+    location:
+      - -3400
+      - -11036
+  - type: single box
+    location:
+      - -3300
+      - -11036
+  - type: single box
+    location:
+      - -3600
+      - -11036
+  - type: single box
+    location:
+      - -3500
+      - -11036
+  - type: single box
+    location:
+      - -3700
+      - -11036
+  - type: single box
+    location:
+      - -3800
+      - -11036
+  - type: single box
+    location:
+      - -4000
+      - -11036
+  - type: single box
+    location:
+      - -3900
+      - -11036
+  - type: single box
+    location:
+      - -4100
+      - -10936
+  - type: single box
+    location:
+      - -4100
+      - -10736
+  - type: single box
+    location:
+      - -4100
+      - -10836
+  - type: single box
+    location:
+      - -4100
+      - -10636
+  - type: single box
+    location:
+      - -4100
+      - -10536
+  - type: single box
+    location:
+      - -4100
+      - -10436
+  - type: single box
+    location:
+      - -4100
+      - -10336
+  - type: single box
+    location:
+      - -4100
+      - -10236
+  - type: single box
+    location:
+      - -4100
+      - -10136
+  - type: single box
+    location:
+      - -4100
+      - -10036
+  - type: single box
+    location:
+      - -4100
+      - -9936
+  - type: single box
+    location:
+      - -4100
+      - -9836
+  - type: single box
+    location:
+      - -4100
+      - -9736
+  - type: single box
+    location:
+      - -4100
+      - -9636
+  - type: single box
+    location:
+      - -4100
+      - -9536
+  - type: single box
+    location:
+      - -4100
+      - -9436
+  - type: single box
+    location:
+      - -4100
+      - -9336
+  - type: single box
+    location:
+      - -4100
+      - -9236
+  - type: single box
+    location:
+      - -4100
+      - -9136
+  - type: single box
+    location:
+      - -4100
+      - -9036
+  - type: single box
+    location:
+      - -4100
+      - -8936
+  - type: single box
+    location:
+      - -4100
+      - -8836
+  - type: single box
+    location:
+      - -4100
+      - -8736
+  - type: single box
+    location:
+      - -4100
+      - -8636
+  - type: single box
+    location:
+      - -4100
+      - -8536
+  - type: single box
+    location:
+      - -4100
+      - -8436
+  - type: single box
+    location:
+      - -4100
+      - -8336
+  - type: single box
+    location:
+      - -4100
+      - -8236
+  - type: single box
+    location:
+      - -4100
+      - -8136
+  - type: single box
+    location:
+      - -4100
+      - -8036
+  - type: single box
+    location:
+      - -4100
+      - -7936
+  - type: single box
+    location:
+      - -4100
+      - -7836
+  - type: single box
+    location:
+      - -4100
+      - -7736
+  - type: single box
+    location:
+      - -4100
+      - -7636
+  - type: single box
+    location:
+      - -4100
+      - -7536
+  - type: single box
+    location:
+      - -4100
+      - -7436
+  - type: single box
+    location:
+      - -4100
+      - -7336
+  - type: single box
+    location:
+      - -4100
+      - -7136
+  - type: single box
+    location:
+      - -4100
+      - -7236
+  - type: single box
+    location:
+      - -4100
+      - -7036
+  - type: single box
+    location:
+      - -4100
+      - -6936
+  - type: single box
+    location:
+      - -4100
+      - -6836
+  - type: single box
+    location:
+      - -4100
+      - -6636
+  - type: single box
+    location:
+      - -4100
+      - -6736
+  - type: single box
+    location:
+      - -4100
+      - -6436
+  - type: single box
+    location:
+      - -4100
+      - -6536
+  - type: single box
+    location:
+      - -4100
+      - -6336
+  - type: single box
+    location:
+      - -4100
+      - -6236
+  - type: single box
+    location:
+      - -4100
+      - -6136
+  - type: single box
+    location:
+      - -4100
+      - -5936
+  - type: single box
+    location:
+      - -4100
+      - -6036
+  - type: single box
+    location:
+      - -4100
+      - -5836
+  - type: single box
+    location:
+      - -4100
+      - -5736
+  - type: single box
+    location:
+      - -4100
+      - -5536
+  - type: single box
+    location:
+      - -4100
+      - -5436
+  - type: single box
+    location:
+      - -4100
+      - -5636
+  - type: single box
+    location:
+      - -4100
+      - -5236
+  - type: single box
+    location:
+      - -4100
+      - -5336
+  - type: single box
+    location:
+      - -4100
+      - -5136
+  - type: single box
+    location:
+      - -4100
+      - -5036
+  - type: single box
+    location:
+      - -4100
+      - -4936
+  - type: single box
+    location:
+      - -4100
+      - -4736
+  - type: single box
+    location:
+      - -4100
+      - -4836
+  - type: single box
+    location:
+      - -4100
+      - -4536
+  - type: single box
+    location:
+      - -4100
+      - -4636
+  - type: single box
+    location:
+      - -4100
+      - -4436
+  - type: single box
+    location:
+      - -4100
+      - -4336
+  - type: single box
+    location:
+      - -4100
+      - -4236
+  - type: single box
+    location:
+      - -4100
+      - -4136
+  - type: single box
+    location:
+      - -4100
+      - -3936
+  - type: single box
+    location:
+      - -4100
+      - -3836
+  - type: single box
+    location:
+      - -4100
+      - -4036
+  - type: single box
+    location:
+      - -4100
+      - -3736
+  - type: single box
+    location:
+      - -4100
+      - -3636
+  - type: single box
+    location:
+      - -4100
+      - -3436
+  - type: single box
+    location:
+      - -4100
+      - -3536
+  - type: single box
+    location:
+      - -4100
+      - -3336
+  - type: single box
+    location:
+      - -4100
+      - -3036
+  - type: single box
+    location:
+      - -4100
+      - -3236
+  - type: single box
+    location:
+      - -4100
+      - -3136
+  - type: single box
+    location:
+      - -4100
+      - -2936
+  - type: single box
+    location:
+      - -4100
+      - -2836
+  - type: single box
+    location:
+      - -4100
+      - -2736
+  - type: single box
+    location:
+      - -4100
+      - -2636
+  - type: single box
+    location:
+      - -4100
+      - -2536
+  - type: single box
+    location:
+      - -4100
+      - -2436
+  - type: single box
+    location:
+      - -4100
+      - -2336
+  - type: single box
+    location:
+      - -4100
+      - -2236
+  - type: single box
+    location:
+      - -4100
+      - -2136
+  - type: single box
+    location:
+      - -4100
+      - -2036
+  - type: single box
+    location:
+      - -4100
+      - -1936
+  - type: single box
+    location:
+      - -4100
+      - -1836
+  - type: single box
+    location:
+      - -4100
+      - -1736
+  - type: single box
+    location:
+      - -4100
+      - -1636
+  - type: single box
+    location:
+      - -4100
+      - -1536
+  - type: single box
+    location:
+      - -4100
+      - -1436
+  - type: single box
+    location:
+      - -4100
+      - -1336
+  - type: single box
+    location:
+      - -4100
+      - -1236
+  - type: single box
+    location:
+      - -4100
+      - -1036
+  - type: single box
+    location:
+      - -4100
+      - -1136
+  - type: single box
+    location:
+      - -4100
+      - -936
+  - type: single box
+    location:
+      - -4100
+      - -836
+  - type: single box
+    location:
+      - -4100
+      - -736
+  - type: single box
+    location:
+      - -4100
+      - -636
+  - type: single box
+    location:
+      - -4000
+      - -536
+  - type: single box
+    location:
+      - -3900
+      - -636
+  - type: single box
+    location:
+      - -3800
+      - -736
+  - type: single box
+    location:
+      - -3700
+      - -636
+  - type: single box
+    location:
+      - -3600
+      - -536
+  - type: single box
+    location:
+      - -3500
+      - -436
+  - type: single box
+    location:
+      - -3600
+      - -336
+  - type: single box
+    location:
+      - -3700
+      - -336
+  - type: single box
+    location:
+      - -3800
+      - -236
+  - type: single box
+    location:
+      - -3900
+      - -136
+  - type: single box
+    location:
+      - -4000
+      - -236
+  - type: single box
+    location:
+      - -4000
+      - -336
+  - type: single box
+    location:
+      - -4000
+      - -436
+  - type: single box
+    location:
+      - -4000
+      - -636
+  - type: single box
+    location:
+      - -4200
+      - -636
+  - type: single box
+    location:
+      - -4200
+      - -536
+  - type: single box
+    location:
+      - -4200
+      - -436
+  - type: single box
+    location:
+      - -4200
+      - -336
+  - type: single box
+    location:
+      - -4200
+      - -236
+  - type: single box
+    location:
+      - -4200
+      - -136
+  - type: single box
+    location:
+      - -4200
+      - 64
+  - type: single box
+    location:
+      - -4200
+      - -36
+  - type: single box
+    location:
+      - -4200
+      - 164
+  - type: single box
+    location:
+      - -4200
+      - 264
+  - type: single box
+    location:
+      - -4200
+      - 364
+  - type: single box
+    location:
+      - -4200
+      - 464
+  - type: single box
+    location:
+      - -4200
+      - 564
+  - type: single box
+    location:
+      - -4100
+      - 664
+  - type: single box
+    location:
+      - -4000
+      - 664
+  - type: single box
+    location:
+      - -3900
+      - 664
+  - type: single box
+    location:
+      - -3700
+      - 664
+  - type: single box
+    location:
+      - -3800
+      - 664
+  - type: single box
+    location:
+      - -3600
+      - 664
+  - type: single box
+    location:
+      - -3500
+      - 664
+  - type: single box
+    location:
+      - -3400
+      - 664
+  - type: single box
+    location:
+      - -3300
+      - 664
+  - type: single box
+    location:
+      - -3000
+      - 564
+  - type: single box
+    location:
+      - -3000
+      - 464
+  - type: single box
+    location:
+      - -3000
+      - 364
+  - type: single box
+    location:
+      - -3000
+      - 264
+  - type: single box
+    location:
+      - -3000
+      - 164
+  - type: single box
+    location:
+      - -3000
+      - 64
+  - type: single box
+    location:
+      - -3000
+      - -36
+  - type: single box
+    location:
+      - -3000
+      - -136
+  - type: single box
+    location:
+      - -3000
+      - -236
+  - type: single box
+    location:
+      - -3000
+      - -336
+  - type: single box
+    location:
+      - -2900
+      - -436
+  - type: single box
+    location:
+      - -2800
+      - -436
+  - type: single box
+    location:
+      - -2700
+      - -436
+  - type: single box
+    location:
+      - -2500
+      - -436
+  - type: single box
+    location:
+      - -2400
+      - -436
+  - type: single box
+    location:
+      - -2600
+      - -436
+  - type: single box
+    location:
+      - -2300
+      - -336
+  - type: single box
+    location:
+      - -2400
+      - -236
+  - type: single box
+    location:
+      - -2500
+      - -236
+  - type: single box
+    location:
+      - -2600
+      - -236
+  - type: single box
+    location:
+      - -2700
+      - -236
+  - type: single box
+    location:
+      - -2800
+      - -236
+  - type: single box
+    location:
+      - -2800
+      - -136
+  - type: single box
+    location:
+      - -2700
+      - -136
+  - type: single box
+    location:
+      - -2600
+      - -136
+  - type: single box
+    location:
+      - -2400
+      - -136
+  - type: single box
+    location:
+      - -2500
+      - -136
+  - type: single box
+    location:
+      - -2400
+      - -36
+  - type: single box
+    location:
+      - -2500
+      - -36
+  - type: single box
+    location:
+      - -2600
+      - -36
+  - type: single box
+    location:
+      - -2800
+      - -36
+  - type: single box
+    location:
+      - -2700
+      - -36
+  - type: single box
+    location:
+      - -2800
+      - 64
+  - type: single box
+    location:
+      - -2700
+      - 64
+  - type: single box
+    location:
+      - -2600
+      - 64
+  - type: single box
+    location:
+      - -2500
+      - 64
+  - type: single box
+    location:
+      - -2400
+      - 64
+  - type: single box
+    location:
+      - -2400
+      - 164
+  - type: single box
+    location:
+      - -2500
+      - 164
+  - type: single box
+    location:
+      - -2600
+      - 164
+  - type: single box
+    location:
+      - -2700
+      - 164
+  - type: single box
+    location:
+      - -2800
+      - 164
+  - type: single box
+    location:
+      - -2800
+      - 264
+  - type: single box
+    location:
+      - -2700
+      - 264
+  - type: single box
+    location:
+      - -2600
+      - 264
+  - type: single box
+    location:
+      - -2500
+      - 264
+  - type: single box
+    location:
+      - -2400
+      - 264
+  - type: single box
+    location:
+      - -2400
+      - 364
+  - type: single box
+    location:
+      - -2500
+      - 364
+  - type: single box
+    location:
+      - -2600
+      - 364
+  - type: single box
+    location:
+      - -2700
+      - 364
+  - type: single box
+    location:
+      - -2800
+      - 364
+  - type: single box
+    location:
+      - -2800
+      - 464
+  - type: single box
+    location:
+      - -2700
+      - 464
+  - type: single box
+    location:
+      - -2600
+      - 464
+  - type: single box
+    location:
+      - -2500
+      - 464
+  - type: single box
+    location:
+      - -2400
+      - 464
+  - type: single box
+    location:
+      - -2300
+      - 464
+  - type: single box
+    location:
+      - -2100
+      - 464
+  - type: single box
+    location:
+      - -2200
+      - 464
+  - type: single box
+    location:
+      - -2000
+      - 464
+  - type: single box
+    location:
+      - -1900
+      - 564
+  - type: single box
+    location:
+      - -1700
+      - 664
+  - type: single box
+    location:
+      - -1800
+      - 664
+  - type: single box
+    location:
+      - -1600
+      - 664
+  - type: single box
+    location:
+      - -1400
+      - 664
+  - type: single box
+    location:
+      - -1500
+      - 664
+  - type: single box
+    location:
+      - -1300
+      - 664
+  - type: single box
+    location:
+      - -1100
+      - 664
+  - type: single box
+    location:
+      - -1200
+      - 664
+  - type: single box
+    location:
+      - -1000
+      - 664
+  - type: single box
+    location:
+      - -900
+      - 664
+  - type: single box
+    location:
+      - -800
+      - 664
+  - type: single box
+    location:
+      - -700
+      - 664
+  - type: single box
+    location:
+      - -600
+      - 664
+  - type: single box
+    location:
+      - -500
+      - 564
+  - type: single box
+    location:
+      - -500
+      - 464
+  - type: single box
+    location:
+      - -500
+      - 364
+obstacles:
+  - type: gear
+    location:
+      - 200
+      - 664
+  - type: gear
+    location:
+      - 200
+      - 564
+  - type: gear
+    location:
+      - 300
+      - 664
+  - type: gear
+    location:
+      - 112
+      - 663
+  - type: gear
+    location:
+      - 700
+      - 564
+  - type: gear
+    location:
+      - 700
+      - 464
+  - type: gear
+    location:
+      - 800
+      - 264
+  - type: gear
+    location:
+      - 800
+      - 164
+  - type: gear
+    location:
+      - 900
+      - -136
+  - type: gear
+    location:
+      - 900
+      - -36
+  - type: gear
+    location:
+      - 882
+      - -224
+  - type: gear
+    location:
+      - 5400
+      - -1936
+  - type: gear
+    location:
+      - 5600
+      - -1736
+  - type: gear
+    location:
+      - 5400
+      - -1536
+  - type: gear
+    location:
+      - 5600
+      - -1336
+  - type: gear
+    location:
+      - 5600
+      - -1236
+  - type: gear
+    location:
+      - 5500
+      - -1236
+  - type: gear
+    location:
+      - 4100
+      - -236
+  - type: gear
+    location:
+      - 4200
+      - -236
+  - type: gear
+    location:
+      - 4300
+      - -236
+  - type: gear
+    location:
+      - 4500
+      - -236
+  - type: gear
+    location:
+      - 4400
+      - -236
+  - type: gear
+    location:
+      - 4600
+      - -236
+  - type: gear
+    location:
+      - 4700
+      - -236
+  - type: gear
+    location:
+      - 4800
+      - -236
+  - type: gear
+    location:
+      - 4900
+      - -236
+  - type: gear
+    location:
+      - 5000
+      - -236
+  - type: gear
+    location:
+      - 5100
+      - -236
+  - type: gear
+    location:
+      - 5200
+      - -236
+  - type: gear
+    location:
+      - 5300
+      - -236
+  - type: gear
+    location:
+      - 5400
+      - -236
+  - type: gear
+    location:
+      - 5500
+      - -236
+  - type: gear
+    location:
+      - 5600
+      - -236
+  - type: gear
+    location:
+      - 5700
+      - -236
+  - type: gear
+    location:
+      - 5800
+      - -236
+  - type: gear
+    location:
+      - 5900
+      - -236
+  - type: gear
+    location:
+      - 6000
+      - -236
+  - type: gear
+    location:
+      - 6100
+      - -236
+  - type: gear
+    location:
+      - 6200
+      - -236
+  - type: gear
+    location:
+      - 6300
+      - -236
+  - type: gear
+    location:
+      - 6400
+      - -236
+  - type: gear
+    location:
+      - 6500
+      - -236
+  - type: gear
+    location:
+      - 6600
+      - -236
+  - type: gear
+    location:
+      - 6700
+      - -236
+  - type: gear
+    location:
+      - 2900
+      - 364
+  - type: gear
+    location:
+      - 2900
+      - 464
+on off obstacles:
+  - type: spikes
+    location:
+      - 3500
+      - 739
+  - type: spikes
+    location:
+      - 3600
+      - 739
+  - type: spikes
+    location:
+      - 3700
+      - 739
+  - type: spikes
+    location:
+      - 3800
+      - 739
+  - type: spikes
+    location:
+      - 3900
+      - 739
+  - type: spikes
+    location:
+      - 4000
+      - 739
+  - type: spikes
+    location:
+      - 4100
+      - 739
+  - type: spikes
+    location:
+      - 4200
+      - 739
+  - type: spikes
+    location:
+      - 4400
+      - 739
+  - type: spikes
+    location:
+      - 4300
+      - 739
+  - type: spikes
+    location:
+      - 4500
+      - 739
+  - type: spikes
+    location:
+      - 4600
+      - 739
+  - type: spikes
+    location:
+      - 4700
+      - 739
+  - type: spikes
+    location:
+      - 4800
+      - 739
+  - type: spikes
+    location:
+      - 4900
+      - 739
+  - type: spikes
+    location:
+      - 5000
+      - 739
+  - type: spikes
+    location:
+      - 5100
+      - 739
+bullet rotators:
+  - type: up
+    location:
+      - 1500
+      - -4336
+  - type: left
+    location:
+      - 1500
+      - -11036
+  - type: down
+    location:
+      - -4100
+      - -11036
+  - type: right
+    location:
+      - -4100
+      - -536
+  - type: up
+    location:
+      - -3900
+      - -536
+  - type: right
+    location:
+      - -3900
+      - -736
+  - type: down
+    location:
+      - -3700
+      - -736
+  - type: right
+    location:
+      - -3700
+      - -536
+  - type: down
+    location:
+      - -3500
+      - -536
+  - type: left
+    location:
+      - -3500
+      - -336
+  - type: down
+    location:
+      - -3800
+      - -336
+  - type: left
+    location:
+      - -3800
+      - -136
+  - type: up
+    location:
+      - -4000
+      - -136
+  - type: left
+    location:
+      - -4000
+      - -736
+  - type: down
+    location:
+      - -4200
+      - -736
+  - type: right
+    location:
+      - -4200
+      - 664
+  - type: up
+    location:
+      - -500
+      - 664
+  - type: up
+    location:
+      - -3200
+      - 664
+  - type: right
+    location:
+      - -3200
+      - 564
+  - type: down
+    location:
+      - -3100
+      - 564
+  - type: right
+    location:
+      - -3100
+      - 664
+  - type: up
+    location:
+      - -3000
+      - 664
+  - type: right
+    location:
+      - -3000
+      - -436
+  - type: down
+    location:
+      - -2300
+      - -436
+  - type: left
+    location:
+      - -2300
+      - -236
+  - type: down
+    location:
+      - -2900
+      - -236
+  - type: right
+    location:
+      - -2900
+      - -136
+  - type: down
+    location:
+      - -2300
+      - -136
+  - type: down
+    location:
+      - -2900
+      - -36
+  - type: left
+    location:
+      - -2300
+      - -36
+  - type: right
+    location:
+      - -2900
+      - 64
+  - type: down
+    location:
+      - -2300
+      - 64
+  - type: left
+    location:
+      - -2300
+      - 164
+  - type: down
+    location:
+      - -2900
+      - 164
+  - type: right
+    location:
+      - -2900
+      - 264
+  - type: down
+    location:
+      - -2300
+      - 264
+  - type: left
+    location:
+      - -2300
+      - 364
+  - type: down
+    location:
+      - -2900
+      - 364
+  - type: right
+    location:
+      - -2900
+      - 464
+  - type: down
+    location:
+      - -1900
+      - 464
+  - type: right
+    location:
+      - -1900
+      - 664
+flip gravity: []
+speed: []
+slow: []
+disappearing: []
+jumpers: []
+buttons: []
+launchers: []
+teleports:
+  - type: purple
+    location:
+      - 1000
+      - -336
+    pair: 0
+  - type: purple
+    location:
+      - 5600
+      - -2336
+    pair: 0
+  - type: purple
+    location:
+      - 1400
+      - -1536
+    pair: 1
+  - type: purple
+    location:
+      - 2000
+      - 664
+    pair: 1
+low gravity: []
+chase areas: []

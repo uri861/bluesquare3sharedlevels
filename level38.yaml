@@ -1,0 +1,281 @@
+background: (0, 191, 255)
+player:
+  size:
+    - 80
+    - 80
+  speed: 10
+  jump speed: 30
+  gravity: 1.5
+  die sound: sound\die sound.mp3
+  location:
+    - 300
+    - 684
+  images:
+    regular: graphics\character.png
+    right: graphics\right character.png
+    left: graphics\left character.png
+    jump: graphics\jump character.png
+    die: graphics\die character.png
+monster:
+  location:
+    - 3300
+    - 684
+  size:
+    - 80
+    - 80
+  gravity: 0.1
+  speed: 5
+  jump speed: 30
+  die sound: sound\die sound.mp3
+  images:
+    regular: graphics\monster.png
+    right: graphics\monster right.png
+    left: graphics\monster left.png
+    jump: graphics\monster jump.png
+    die: graphics\die monster.png
+  horns:
+    image: graphics\monster horns.png
+    size:
+      - 107
+      - 50
+    relative location:
+      - -13
+      - -35
+gun:
+  image: graphics\gun.png
+  location:
+    - 2453
+    - 689
+  size:
+    - 95
+    - 75
+  price: 0
+  strength: 10
+  bullet speed: 15
+  bullet image: graphics\bullet.png
+checkpoints:
+  green flag image: graphics\green flag.png
+  red flag image: graphics\red flag.png
+  sound: sound\ping.mp3
+  locations: []
+coins:
+  image: graphics\coin.png
+  size:
+    - 50
+    - 50
+  sound: sound\cha-ching.mp3
+  locations: []
+coins that slows the monster:
+  image: graphics\red coin.png
+  size:
+    - 81
+    - 81
+  sound: sound\cha-ching.mp3
+  speed down: 4
+  locations: []
+boxes:
+  - type: single box
+    location:
+      - 3350
+      - 714
+  - type: single box
+    location:
+      - 3450
+      - 664
+  - type: single box
+    location:
+      - 3250
+      - 664
+  - type: single box
+    location:
+      - 3250
+      - 414
+  - type: single box
+    location:
+      - 3200
+      - 614
+  - type: single box
+    location:
+      - 3400
+      - 614
+  - type: single box
+    location:
+      - 3300
+      - 614
+  - type: single box
+    location:
+      - 3350
+      - 514
+  - type: single box
+    location:
+      - 3200
+      - 514
+  - type: single box
+    location:
+      - 3250
+      - 564
+  - type: single box
+    location:
+      - 3200
+      - 714
+  - type: single box
+    location:
+      - 3150
+      - 664
+  - type: single box
+    location:
+      - 3050
+      - 614
+  - type: single box
+    location:
+      - 3100
+      - 564
+  - type: single box
+    location:
+      - 3150
+      - 514
+  - type: single box
+    location:
+      - 3200
+      - 464
+  - type: single box
+    location:
+      - 3400
+      - 464
+  - type: single box
+    location:
+      - 3300
+      - 464
+  - type: single box
+    location:
+      - 3700
+      - 614
+  - type: single box
+    location:
+      - 3500
+      - 614
+  - type: single box
+    location:
+      - 3500
+      - 564
+  - type: single box
+    location:
+      - 3450
+      - 514
+  - type: single box
+    location:
+      - 3500
+      - 664
+  - type: single box
+    location:
+      - 3250
+      - 714
+  - type: single box
+    location:
+      - 3200
+      - 664
+  - type: single box
+    location:
+      - 3100
+      - 664
+  - type: single box
+    location:
+      - 3050
+      - 564
+  - type: single box
+    location:
+      - 3200
+      - 414
+obstacles:
+  - type: short laser
+    location:
+      - 500
+      - 714
+  - type: short laser
+    location:
+      - 500
+      - 614
+  - type: short laser
+    location:
+      - 600
+      - 614
+  - type: short laser
+    location:
+      - 600
+      - 714
+  - type: short laser
+    location:
+      - 900
+      - 614
+  - type: short laser
+    location:
+      - 900
+      - 714
+  - type: short laser
+    location:
+      - 1000
+      - 714
+  - type: short laser
+    location:
+      - 1000
+      - 614
+  - type: short laser
+    location:
+      - 1700
+      - 714
+  - type: short laser
+    location:
+      - 1800
+      - 714
+  - type: short laser
+    location:
+      - 1300
+      - 714
+  - type: short laser
+    location:
+      - 1400
+      - 714
+  - type: short laser
+    location:
+      - 1400
+      - 614
+  - type: short laser
+    location:
+      - 1300
+      - 614
+  - type: short laser
+    location:
+      - 1700
+      - 614
+  - type: short laser
+    location:
+      - 1800
+      - 614
+  - type: short laser
+    location:
+      - 2100
+      - 714
+  - type: short laser
+    location:
+      - 2200
+      - 714
+  - type: short laser
+    location:
+      - 2200
+      - 614
+  - type: short laser
+    location:
+      - 2100
+      - 614
+on off obstacles: []
+bullet rotators: []
+flip gravity: []
+speed: []
+slow: []
+disappearing: []
+jumpers: []
+buttons: []
+launchers: []
+teleports: []
+low gravity: []
+chase areas: []

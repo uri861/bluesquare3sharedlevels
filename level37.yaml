@@ -150,6 +150,42 @@ boxes:
     location:
       - 3900
       - 514
+  - type: short black line col
+    location:
+      - 3400
+      - 564
+  - type: short black line
+    location:
+      - 3400
+      - 664
+  - type: short black line
+    location:
+      - 3400
+      - 564
+  - type: short black line
+    location:
+      - 3400
+      - 464
+  - type: short black line col
+    location:
+      - 3500
+      - 564
+  - type: short black line col
+    location:
+      - 3400
+      - 464
+  - type: short black line
+    location:
+      - 3600
+      - 464
+  - type: short black line col
+    location:
+      - 3700
+      - 464
+  - type: short black line col
+    location:
+      - 3700
+      - 564
 obstacles:
   - type: short laser
     location:
@@ -218,6 +254,14 @@ obstacles:
   - type: short laser
     location:
       - 2400
+      - 714
+  - type: short laser
+    location:
+      - 2700
+      - 714
+  - type: short laser
+    location:
+      - 2800
       - 714
 on off obstacles: []
 bullet rotators: []

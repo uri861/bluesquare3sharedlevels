@@ -211,6 +211,14 @@ obstacles:
     location:
       - 3150
       - 614
+  - type: short laser
+    location:
+      - 2300
+      - 714
+  - type: short laser
+    location:
+      - 2400
+      - 714
 on off obstacles: []
 bullet rotators: []
 flip gravity: []
